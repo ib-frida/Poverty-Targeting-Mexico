@@ -1,14 +1,16 @@
-# Who gets wrongly left out when an algorithm decides who is poor?
+# Poverty targeting in Mexico: an audit of six selection rules
 
 Frida Ibarra, December 2026
 
 ## Summary
 
-- **AMAI's household score leaves out 43.3% of poor people in Mexico** if a programme uses it to choose who gets in. AMAI designed the score for market research, not for this.
-- **One extra question helps more than machine learning (ML).** Asking how many people live in the home, and refitting the rule, cuts that to 35.0%.
-- **ML adds little with short forms.** With the same 15 questions, it leaves out 0.7 points fewer than a simple regression.
-- **The fix has a cost.** Poor people in homes of five or more are left out less often (52% to 25%). Those in homes of one or two are left out far more often (15% to 67%).
-- **No rule gets close to zero.** The best one leaves out a third of poor people, so any programme using a score needs another way in.
+AMAI's household score would leave out 43.3% of poor people in Mexico if a programme used it to choose who gets in. AMAI designed the score for market research, not for this.
+
+One extra question helps more than machine learning (ML). Asking how many people live in the home, and refitting the rule, cuts the share left out to 35.0%. With the same 15 questions, ML leaves out only 0.7 points fewer than a simple regression.
+
+Asking about household size also moves the error. Poor people in homes of five or more are left out less often (52% to 25%), and those in homes of one or two far more often (15% to 67%).
+
+The best rule still leaves out a third of poor people, so any programme using a score needs another way in.
 
 ## The problem
 
@@ -16,9 +18,9 @@ Cash transfer programmes often cannot check income. Many score households on eas
 
 AMAI, Mexico's association of market research agencies, publishes a well-known score of this kind. Its socioeconomic level (NSE) uses six questions: schooling of the household head, full bathrooms, cars, fixed internet, working people and bedrooms. It is public and built with Mexico's national income survey.
 
-I simulated a programme that uses it, and asked which poor people it would leave out and what fixes that better: ML, or more questions.
+I simulated a programme that uses it, measured which poor people it would leave out, and compared ML with extra questions as ways of reducing that error.
 
-## How the test works
+## Test design
 
 | Step | What I did |
 |---|---|
@@ -30,7 +32,7 @@ I simulated a programme that uses it, and asked which poor people it would leave
 
 Because there are as many places as poor people, the share of places that go to people who are not poor is almost the same as the error shown here.
 
-## Which rule leaves out fewer poor people?
+## Error by rule
 
 ![Share of poor people left out by each rule](figures/all_rules.png)
 
@@ -46,16 +48,16 @@ Household size matters because poverty is measured per person. AMAI's score esti
 
 The three rules that include household size do better than the three that do not at every programme size I tried, from 10% to 60% of people.
 
-## Who is left out?
+## Error by group
 
 ![Share of poor people left out by group](figures/by_group.png)
 
-- **Household size.** AMAI's score leaves out large poor homes. Adding household size reverses the problem. Homes of one or two hold 9% of poor people, and homes of five or more hold 54%, so the total error still falls.
-- **Women.** Among people with similar incomes, the 15-question ML rule leaves out poor people in homes headed by women more often, by 3.6 points (1.9 to 5.7). With AMAI's score the gap runs the other way (-4.9, -7.4 to -2.8). With AMAI's questions plus household size there is no clear gap.
-- **Older people.** The ML rule also leaves out poor people more often when the head is 65 or over, by 3.9 points at similar incomes (1.2 to 6.2).
-- **Indigenous and rural homes** are left out less often than others under every rule. This is probably because they more often lack the things the questions ask about. Urban poverty is harder to see: between 42% and 52% of the urban poor are left out.
+- AMAI's score leaves out large poor homes. Adding household size reverses the problem. Homes of one or two hold 9% of poor people, and homes of five or more hold 54%, so the total error still falls.
+- Among people with similar incomes, the 15-question ML rule leaves out poor people in homes headed by women more often, by 3.6 points (1.9 to 5.7). With AMAI's score the gap runs the other way (-4.9, -7.4 to -2.8). With AMAI's questions plus household size there is no clear gap.
+- The ML rule also leaves out poor people more often when the head is 65 or over, by 3.9 points at similar incomes (1.2 to 6.2).
+- Indigenous and rural homes are left out less often than others under every rule. This is probably because they more often lack the things the questions ask about. Urban poverty is harder to see: between 42% and 52% of the urban poor are left out.
 
-## How poor are the people left out?
+## Error by income level
 
 ![Share of poor people left out by income level](figures/by_income.png)
 
@@ -63,36 +65,37 @@ All rules do better with the poorest, but none reaches them all. Among people wi
 
 ## What this suggests for programme teams
 
-1. **Do not use NSE on its own to choose households.** AMAI's two lowest levels, D and E, hold 25% of people and would leave out 58% of poor people.
-2. **Ask how many people live in the home before paying for a more complex model.** It is the cheapest gain found here. People may have a reason to overstate it, so it needs checking.
-3. **Look at small homes before adopting the new rule.** A separate cut-off or a second route for people living alone or in pairs could help. I did not test either.
-4. **Ask for errors by group, not only the average.** The rule with the lowest average error is also the one that opens a gap against homes headed by women.
-5. **Keep an appeals route.** Every rule tested leaves out about a third of poor people or more.
+1. Do not use NSE on its own to choose households. AMAI's two lowest levels, D and E, hold 25% of people and would leave out 58% of poor people.
+2. Ask how many people live in the home before paying for a more complex model. It is the cheapest gain found here. People may have a reason to overstate it, so it needs checking.
+3. Look at small homes before adopting the new rule. A separate cut-off or a second route for people living alone or in pairs could help. I did not test either.
+4. Ask for errors by group, not only the average. The rule with the lowest average error is also the one that opens a gap against homes headed by women.
+5. Keep an appeals route. Every rule tested leaves out about a third of poor people or more.
 
 ## Limits
 
-- **This is a simulation.** It does not evaluate any real programme, and the finding is about this use of NSE, not about NSE for market research.
-- **The result on household size depends on the official measure.** Mexico's formula gives little weight to what people save by sharing a home. A different formula could shrink the gain, and the harm to small homes.
-- **ML was tested on 15 questions at most.** With many more variables it might gain more (see Earlier work).
-- **Income poverty only.** Mexico's headline rate, 29.6% in 2024, is multidimensional and different.
-- **Reported income has errors.** Some "mistakes" may come from the survey, not from the rules.
-- **The survey changed between years.** The 2022 sample came from the 2010 census and the 2024 sample from the 2020 census. Poverty also fell. The test cannot show how fast a rule goes out of date.
-- **Intervals cover sampling only.** They leave out the uncertainty from training the models.
-- **Nothing here is causal.** It shows who is left out, not why.
+- This is a simulation. It does not evaluate any real programme, and it says nothing about NSE as a market research tool.
+- The result on household size depends on the official measure. Mexico's formula gives little weight to what people save by sharing a home. A different formula could shrink the gain, and the harm to small homes.
+- ML was tested on 15 questions at most. With many more variables it might gain more (see Earlier work).
+- The study covers income poverty. Mexico's headline rate, 29.6% in 2024, is multidimensional and different.
+- Reported income has errors. Some "mistakes" may come from the survey, not from the rules.
+- The survey changed between years. The 2022 sample came from the 2010 census and the 2024 sample from the 2020 census. Poverty also fell. The test cannot show how fast a rule goes out of date.
+- Intervals cover sampling only. They leave out the uncertainty from training the models.
+- The results show who is left out. They do not explain why.
 
 ## Method
 
-- **Official figures first.** I ran the official poverty programs on the survey files. All households match the published results in both years. AMAI's levels also match its published shares for 2022.
-- **Rules.** AMAI's 2024 points, unchanged. AMAI's 2026 rule was fitted on the 2024 survey, so using it would spoil the test. The others predict the log of official income: a linear regression with one term per answer, and gradient boosting, tuned within 2022.
-- **The 15 questions.** AMAI's six, plus household size, children aged 12 or under, people aged 65 or over, floor, piped water, cooking fuel, fridge, washing machine and size of the town.
-- **Not used to score anyone:** income, spending, transfers, sex of the head and Indigenous identity. In 2022, adding the last two did not change the total error.
-- **Ties.** Homes tied at the cut-off get the same chance of a place.
-- **No bathroom answer.** Homes without a toilet are not asked about bathrooms. They count as having none.
-- **Groups.** A home is Indigenous if the head or partner speaks an Indigenous language. Results by self-identification point the same way.
-- **Similar incomes.** Gaps between groups are averaged over ten income levels among poor people.
-- **Intervals.** 500 resamples of the survey's sampling areas.
+- Official figures first. I ran the official poverty programs on the survey files. All households match the published results in both years. AMAI's levels also match its published shares for 2022.
+- Rules. AMAI's 2024 points, unchanged. AMAI's 2026 rule was fitted on the 2024 survey, so using it would spoil the test. The others predict the log of official income: a linear regression with one term per answer, and gradient boosting, tuned within 2022.
+- The 15 questions. AMAI's six, plus household size, children aged 12 or under, people aged 65 or over, floor, piped water, cooking fuel, fridge, washing machine and size of the town.
+- Not used to score anyone: income, spending, transfers, sex of the head and Indigenous identity. In 2022, adding the last two did not change the total error.
+- Ties. Homes tied at the cut-off get the same chance of a place.
+- No bathroom answer. Homes without a toilet are not asked about bathrooms. They count as having none.
+- Groups. A home is Indigenous if the head or partner speaks an Indigenous language. Results by self-identification point the same way.
+- Similar incomes. Gaps between groups are averaged over ten income levels among poor people.
+- Intervals. 500 resamples of the survey's sampling areas.
 
-**Changes made along the way**
+### Changes made along the way
+
 - My first design counted places in people and errors in households, which rewards rules that pick small homes. After seeing the 2022 results, and before opening 2024, I changed both to people. Counted in households, the order of the rules is the same.
 - I added the rule with household size at the same point, because 2022 showed that one question doing most of the work.
 - After freezing the rules, I allowed for one 2024 home with a blank bathroom answer. No error had been computed yet.
@@ -104,7 +107,7 @@ All rules do better with the poorest, but none reaches them all. Among people wi
 | [Noriega and others, 2018](https://data.bloomberglp.com/company/sites/2/2018/09/algorithm-fairness-efficiency_.pdf), Mexico, Ecuador and Costa Rica | In Mexico, poor elderly households were 2.2 times as likely to be left out as poor nuclear families | Their comparison is by family type, so it is not the same gap |
 | [Noriega Campero, 2019](https://www.media.mit.edu/publications/human-and-artificial-intelligence-in-decision-systems-for-social-development/), chapter 4, Colombia and Costa Rica | ML cut the error by 20% in Colombia and 32% in Costa Rica, and helped every group | Here ML cuts it by about 2% with 15 questions |
 
-Why might ML help so much more there? That study fed it features built from the full survey, such as people per room and patterns across members. I gave both methods the same 15 simple answers, which is closer to a short form. The two results can both be true: ML may need richer data to pay off.
+ML may help more there because of the data. That study fed it features built from the full survey, such as people per room and patterns across members. I gave both methods the same 15 simple answers, which is closer to a short form. The two results can both be true: ML may need richer data to pay off.
 
 The 2019 study also found poor urban homes left out more often in Colombia, and poor people living alone in Costa Rica. The urban gap appears here under every rule, and the gap for small homes appears once a rule asks household size. The measures differ, though: that study gave each group as many places as it had poor households. It had already checked errors by sex of the head and family size, and tested a later year, so those ideas are not new. What I add is the audit of AMAI's score and the test of household size as a single added question. Neither turned up in earlier work, but this was not a systematic review.
 

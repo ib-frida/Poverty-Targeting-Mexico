@@ -1,15 +1,13 @@
-# Who gets wrongly left out when an algorithm decides who is poor?
+# Poverty targeting in Mexico: an audit of six selection rules
 
-An audit of six rules for choosing poor households in Mexico, from a public six-question score to machine learning (ML).
-
-**Question:** if a programme used AMAI's socioeconomic level (NSE) to choose households, which poor people would be left out, and what fixes that better: ML, or more questions?
+I simulated a programme that chooses households with AMAI's socioeconomic level (NSE), a public six-question score, and measured which poor people it would leave out. I then compared two ways of reducing the error: machine learning (ML) and extra questions.
 
 ## Main findings
 
 - AMAI's score leaves out 43.3% of poor people. It was designed for market research, not for this.
 - Adding one question, household size, and refitting the rule cuts that to 35.0%.
 - ML adds little with short forms: 0.7 points with 15 questions, and no clear gain with six.
-- The fix has a cost. Poor people in homes of one or two go from 15% left out to 67%.
+- The new rule is worse for small homes. The share of poor people left out in homes of one or two rises from 15% to 67%.
 
 This is a simulation with survey data. It does not evaluate any real programme. Full findings, limits and suggestions are in [Report.md](Report.md).
 
