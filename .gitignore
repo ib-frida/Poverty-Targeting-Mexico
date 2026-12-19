@@ -1,0 +1,7 @@
+# Source files: get them with code/00_download.py
+data/raw/
+# Household-level files are not published
+data/processed/households_*.csv
+data/processed/scores_*.csv
+__pycache__/
+.ipynb_checkpoints/

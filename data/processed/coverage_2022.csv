@@ -1,0 +1,65 @@
+rule,coverage,exclusion
+AMAI points,0.1,83.14170786663948
+AMAI points,0.2,67.57151705861655
+AMAI points,0.3,53.50888898087707
+AMAI points,0.354,46.54828416184569
+AMAI points,0.4,40.97914224069334
+AMAI points,0.435,36.9444669043934
+AMAI points,0.5,30.25101207451043
+AMAI points,0.6,21.022128349126177
+"OLS, short",0.1,82.76268021254351
+"OLS, short",0.2,66.60933357800553
+"OLS, short",0.3,52.83961514790284
+"OLS, short",0.354,46.21088204954395
+"OLS, short",0.4,40.745210400500916
+"OLS, short",0.435,36.80416231734091
+"OLS, short",0.5,30.13328962074852
+"OLS, short",0.6,20.323361289599866
+"Boosting, short",0.1,82.53318117422069
+"Boosting, short",0.2,66.36622173419204
+"Boosting, short",0.3,52.561187965129804
+"Boosting, short",0.354,46.06035298320869
+"Boosting, short",0.4,40.60709395517997
+"Boosting, short",0.435,36.53919655619724
+"Boosting, short",0.5,29.989128758602405
+"Boosting, short",0.6,20.467413680162238
+"OLS, short + size",0.1,79.82577385690571
+"OLS, short + size",0.2,62.55986468623315
+"OLS, short + size",0.3,47.539974730352945
+"OLS, short + size",0.354,40.28034728941172
+"OLS, short + size",0.4,34.7360973375704
+"OLS, short + size",0.435,30.840098166240683
+"OLS, short + size",0.5,23.9672827034298
+"OLS, short + size",0.6,14.890113175946876
+"OLS, long",0.1,79.92524983322588
+"OLS, long",0.2,62.78995900390241
+"OLS, long",0.3,47.47432833537364
+"OLS, long",0.354,40.05408915451707
+"OLS, long",0.4,34.25591366372848
+"OLS, long",0.435,30.10009405796489
+"OLS, long",0.5,23.54971037946361
+"OLS, long",0.6,14.725320513940192
+"Boosting, long",0.1,80.08418519373781
+"Boosting, long",0.2,62.75249765496732
+"Boosting, long",0.3,47.08327199092401
+"Boosting, long",0.354,39.80805410803313
+"Boosting, long",0.4,33.907348805190075
+"Boosting, long",0.435,29.873208572913324
+"Boosting, long",0.5,22.904495768247106
+"Boosting, long",0.6,14.455053047252065
+"OLS, long + sex, Indigenous",0.1,79.93627542578999
+"OLS, long + sex, Indigenous",0.2,62.77780696864504
+"OLS, long + sex, Indigenous",0.3,47.48491475787507
+"OLS, long + sex, Indigenous",0.354,40.070490302718646
+"OLS, long + sex, Indigenous",0.4,34.285215432521554
+"OLS, long + sex, Indigenous",0.435,30.11360602324593
+"OLS, long + sex, Indigenous",0.5,23.527236778325417
+"OLS, long + sex, Indigenous",0.6,14.72552548373406
+"Boosting, long + sex, Indigenous",0.1,80.01953059136744
+"Boosting, long + sex, Indigenous",0.2,62.718592086369355
+"Boosting, long + sex, Indigenous",0.3,47.101503608502135
+"Boosting, long + sex, Indigenous",0.354,39.900732748002206
+"Boosting, long + sex, Indigenous",0.4,33.96758354586621
+"Boosting, long + sex, Indigenous",0.435,29.948428922571118
+"Boosting, long + sex, Indigenous",0.5,22.916587203739333
+"Boosting, long + sex, Indigenous",0.6,14.391030821254434

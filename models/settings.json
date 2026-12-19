@@ -1,0 +1,127 @@
+{
+  "seed": 20261218,
+  "income_floor": 100,
+  "short + size": {
+    "features": [
+      "school",
+      "baths",
+      "cars",
+      "internet",
+      "workers",
+      "bedrooms",
+      "size"
+    ]
+  },
+  "short": {
+    "features": [
+      "school",
+      "baths",
+      "cars",
+      "internet",
+      "workers",
+      "bedrooms"
+    ],
+    "boosting": {
+      "learning_rate": 0.05,
+      "max_iter": 400,
+      "max_leaf_nodes": 8,
+      "min_samples_leaf": 200
+    },
+    "chosen_in_folds": [
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      },
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      },
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      },
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      },
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      }
+    ]
+  },
+  "long": {
+    "features": [
+      "school",
+      "baths",
+      "cars",
+      "internet",
+      "workers",
+      "bedrooms",
+      "size",
+      "children",
+      "older",
+      "floor",
+      "water",
+      "fuel",
+      "fridge",
+      "washer",
+      "locality"
+    ],
+    "boosting": {
+      "learning_rate": 0.05,
+      "max_iter": 400,
+      "max_leaf_nodes": 8,
+      "min_samples_leaf": 200
+    },
+    "chosen_in_folds": [
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      },
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      },
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      },
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      },
+      {
+        "learning_rate": 0.05,
+        "max_iter": 400,
+        "max_leaf_nodes": 8,
+        "min_samples_leaf": 200
+      }
+    ]
+  },
+  "sha256": {
+    "boosting_long.joblib": "edaf272d203d9c64564c1e7e5d635d576b20146e8c1cdcfca82c2e560e687216",
+    "boosting_short.joblib": "909293fde529783c6d2117a96a3f2f69034e538043596b3e956fefd815924ab5",
+    "ols_long.joblib": "ac5ff3fb8aaee51886dde2aba798cd80b58fdbad855aebfa920fb88f5680fa27",
+    "ols_short.joblib": "c146cca24ced944a4eca8d973765819b72a6730bae51ed9a377acfff01aab13f",
+    "ols_short_size.joblib": "39f98e6693acff97844f36704239679705582939d6cd6eafa6feb8c3f1e42664"
+  }
+}

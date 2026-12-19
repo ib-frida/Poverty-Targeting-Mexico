@@ -1,0 +1,784 @@
+count,change,measure,value,low,high
+people,"OLS, short minus AMAI points",exclusion,-1.4891188277661342,-2.059049067126838,-0.8807964003435481
+people,"OLS, short minus AMAI points",inclusion,-1.4876706647755924,-2.0643010757910205,-0.8784270981688038
+people,"OLS, short minus AMAI points",missed_extreme,-0.5023318196002826,-1.8158154865511724,0.7283052799539882
+people,"OLS, short minus AMAI points",gap_of_missed,0.04746940796771426,-0.36290757280951996,0.45414656953158744
+people,"OLS, short minus AMAI points",raw|Woman head,0.42228888822764077,-1.443008087406183,2.284915576866786
+people,"OLS, short minus AMAI points",raw|Man head,-2.2687690527565536,-3.031389069366697,-1.4550573913038711
+people,"OLS, short minus AMAI points",raw|Indigenous,-7.869418562322034,-9.440983475904435,-6.307443402856651
+people,"OLS, short minus AMAI points",raw|Not Indigenous,-0.17333433355349825,-0.9411639522774743,0.5628056011660506
+people,"OLS, short minus AMAI points","raw|Indigenous, self-identified",-6.192773921170755,-7.214694852146526,-4.772717459084865
+people,"OLS, short minus AMAI points","raw|Not, self-identified",1.1088934358581142,0.007927404678637257,2.031846386832491
+people,"OLS, short minus AMAI points",raw|Rural,-5.5642221673770855,-6.592823357016946,-4.557807931238771
+people,"OLS, short minus AMAI points",raw|Urban,0.20003173040728228,-0.6864879629925746,1.1228189545732603
+people,"OLS, short minus AMAI points",raw|Head 65 or over,-1.7320100839214518,-3.7911337889576924,0.16328667898155488
+people,"OLS, short minus AMAI points",raw|Head under 65,-1.4391266302438694,-2.1192163835456683,-0.6865466972117396
+people,"OLS, short minus AMAI points",raw|1 to 2 people,19.84166879790411,18.23681188861422,21.549699219899495
+people,"OLS, short minus AMAI points",raw|3 to 4 people,6.952813237840054,5.866081511583507,7.848938958375968
+people,"OLS, short minus AMAI points",raw|5 or more people,-10.889052350377504,-11.795399652454286,-9.716366923744701
+people,"OLS, short minus AMAI points",gap|Woman head,2.6910579409841944,0.3338785859834776,5.003977590733837
+people,"OLS, short minus AMAI points",like|Woman head,2.811181229606163,0.5904904173355572,5.107875750546806
+people,"OLS, short minus AMAI points",gap|Indigenous,-7.696084228768534,-9.665049266884452,-5.703956666761296
+people,"OLS, short minus AMAI points",like|Indigenous,-8.744473962409135,-10.981772050053598,-6.406077756011211
+people,"OLS, short minus AMAI points","gap|Indigenous, self-identified",-7.301667357028869,-8.996754411359914,-5.220589937077577
+people,"OLS, short minus AMAI points","like|Indigenous, self-identified",-7.579778838699845,-9.190673138154022,-5.474681048906613
+people,"OLS, short minus AMAI points",gap|Rural,-5.764253897784371,-7.425152365552045,-4.219432783231978
+people,"OLS, short minus AMAI points",like|Rural,-5.930637542062893,-7.6348825658783515,-4.437963454894465
+people,"OLS, short minus AMAI points",gap|Head 65 or over,-0.2928834536775824,-2.8109487867061875,1.8262713273265303
+people,"OLS, short minus AMAI points",like|Head 65 or over,-0.24264910966756048,-2.7462290327865966,1.9173983611187915
+people,"OLS, short minus AMAI points",gap|5 or more people,-30.730721148281617,-32.79515084990607,-28.523082554954513
+people,"OLS, short minus AMAI points",like|5 or more people,-30.919991139601926,-33.052388150699784,-28.734524343094094
+people,"Boosting, short minus OLS, short",exclusion,-0.24298255138977254,-0.6314943786844468,0.11028993792787906
+people,"Boosting, short minus OLS, short",inclusion,-0.24274625168572328,-0.629107853183189,0.10981955296409503
+people,"Boosting, short minus OLS, short",missed_extreme,-0.7241378702671746,-1.464658935330449,-0.0015838950384417369
+people,"Boosting, short minus OLS, short",gap_of_missed,-0.2491729558289073,-0.45458592974123313,-0.04270066274191785
+people,"Boosting, short minus OLS, short",raw|Woman head,-0.9284876249115541,-1.6561899108164924,-0.08962634712592546
+people,"Boosting, short minus OLS, short",raw|Man head,0.03663031211981149,-0.5192615006627814,0.44593020689385304
+people,"Boosting, short minus OLS, short",raw|Indigenous,0.8643244413787041,-0.02723341495018653,1.6339564993886329
+people,"Boosting, short minus OLS, short",raw|Not Indigenous,-0.4713381823214817,-0.9188135407499033,0.002798563137931768
+people,"Boosting, short minus OLS, short","raw|Indigenous, self-identified",0.8754111643083178,0.15370210777712057,1.4086345637567959
+people,"Boosting, short minus OLS, short","raw|Not, self-identified",-0.8607150447900764,-1.3535788705164422,-0.3057608302580351
+people,"Boosting, short minus OLS, short",raw|Rural,-0.47214885799048645,-0.9317269895769485,-0.09857022604387958
+people,"Boosting, short minus OLS, short",raw|Urban,-0.14799197999823832,-0.6754851015748444,0.44369948946912685
+people,"Boosting, short minus OLS, short",raw|Head 65 or over,-2.745863377852281,-3.845434124204879,-1.8032364450713123
+people,"Boosting, short minus OLS, short",raw|Head under 65,0.2721636693173153,-0.20351433784237896,0.700098306370402
+people,"Boosting, short minus OLS, short",raw|1 to 2 people,-1.6775256639120641,-2.699261068904525,-0.6263237225751915
+people,"Boosting, short minus OLS, short",raw|3 to 4 people,-0.4421460241146278,-1.0580647400033862,0.1673752491248837
+people,"Boosting, short minus OLS, short",raw|5 or more people,0.13377630375758542,-0.48945707299664976,0.6641887212350428
+people,"Boosting, short minus OLS, short",gap|Woman head,-0.9651179370313656,-1.8850451320796184,0.267494844677417
+people,"Boosting, short minus OLS, short",like|Woman head,-0.9956411195304185,-1.9306309308764489,0.2302410817581985
+people,"Boosting, short minus OLS, short",gap|Indigenous,1.3356626237001805,0.2887815740119069,2.313378683051911
+people,"Boosting, short minus OLS, short",like|Indigenous,1.9092680545115535,0.49234532046680296,3.152395321599423
+people,"Boosting, short minus OLS, short","gap|Indigenous, self-identified",1.7361262090983942,0.6949369261369632,2.440421933255123
+people,"Boosting, short minus OLS, short","like|Indigenous, self-identified",1.933023141946009,0.8452756619769451,2.6935988441463157
+people,"Boosting, short minus OLS, short",gap|Rural,-0.3241568779922446,-1.1610799135036212,0.4082635196933211
+people,"Boosting, short minus OLS, short",like|Rural,-0.29045646106486345,-1.1610747373583974,0.4264767094033487
+people,"Boosting, short minus OLS, short",gap|Head 65 or over,-3.0180270471695962,-4.1870366377724535,-1.8550775710035818
+people,"Boosting, short minus OLS, short",like|Head 65 or over,-3.0814894666683372,-4.30876027518964,-1.8953046692128317
+people,"Boosting, short minus OLS, short",gap|5 or more people,1.8113019676696496,0.43153928064832636,2.9218402059449846
+people,"Boosting, short minus OLS, short",like|5 or more people,1.8001168375351781,0.3745611718531686,2.933540392284132
+people,"OLS, long minus OLS, short",exclusion,-7.950615602899639,-8.62925769158841,-7.346686987839688
+people,"OLS, long minus OLS, short",inclusion,-7.9428836562923095,-8.628317938330868,-7.30102236455963
+people,"OLS, long minus OLS, short",missed_extreme,-8.090293162216085,-9.490901021122715,-6.586523847724896
+people,"OLS, long minus OLS, short",gap_of_missed,-2.1285023450279823,-2.612009531818847,-1.6042398965916334
+people,"OLS, long minus OLS, short",raw|Woman head,-5.1574196378979025,-6.8940293179997685,-3.2277736974704676
+people,"OLS, long minus OLS, short",raw|Man head,-9.089941265516678,-10.111034365386049,-8.292030898478679
+people,"OLS, long minus OLS, short",raw|Indigenous,-3.2791008060134264,-4.796945099969031,-1.8407853813751296
+people,"OLS, long minus OLS, short",raw|Not Indigenous,-8.914003999989667,-9.71832193961802,-8.101570516164244
+people,"OLS, long minus OLS, short","raw|Indigenous, self-identified",-4.755426270024181,-6.283461170544596,-3.772201942959044
+people,"OLS, long minus OLS, short","raw|Not, self-identified",-9.715443360583556,-10.820159737642479,-8.576880871682944
+people,"OLS, long minus OLS, short",raw|Rural,-6.764287346822432,-7.536614756254624,-5.809503027304578
+people,"OLS, long minus OLS, short",raw|Urban,-8.442354552548217,-9.46688203974416,-7.577314765676419
+people,"OLS, long minus OLS, short",raw|Head 65 or over,4.076829393328566,1.9835445517082706,5.847424407036631
+people,"OLS, long minus OLS, short",raw|Head under 65,-10.426120137139222,-11.286979819287852,-9.705512608721314
+people,"OLS, long minus OLS, short",raw|1 to 2 people,28.065502398500605,26.065323092457643,30.115983293466247
+people,"OLS, long minus OLS, short",raw|3 to 4 people,-3.803746632705227,-4.992511390152847,-2.7107869068369914
+people,"OLS, long minus OLS, short",raw|5 or more people,-16.81828073771669,-18.100446503300816,-15.689642531317931
+people,"OLS, long minus OLS, short",gap|Woman head,3.932521627618776,1.7188869503909316,6.31673566377433
+people,"OLS, long minus OLS, short",like|Woman head,3.8601128529213327,1.695297299376049,6.111242064386362
+people,"OLS, long minus OLS, short",gap|Indigenous,5.634903193976239,3.877111494148135,7.499904584341036
+people,"OLS, long minus OLS, short",like|Indigenous,5.658443262231771,3.414503160999221,7.953349722190968
+people,"OLS, long minus OLS, short","gap|Indigenous, self-identified",4.960017090559376,2.7591730070127802,6.7285134109074365
+people,"OLS, long minus OLS, short","like|Indigenous, self-identified",5.180645305927243,2.8165151551272136,7.0502413534449895
+people,"OLS, long minus OLS, short",gap|Rural,1.6780672057257888,0.36569695445052786,3.1920657228473344
+people,"OLS, long minus OLS, short",like|Rural,1.1501888728651792,-0.2415245260162097,2.652437465361921
+people,"OLS, long minus OLS, short",gap|Head 65 or over,14.502949530467788,12.062260022287784,16.716968197479915
+people,"OLS, long minus OLS, short",like|Head 65 or over,14.389159096531117,11.88417422044638,16.648890140543728
+people,"OLS, long minus OLS, short",gap|5 or more people,-44.883783136217296,-47.228954276051205,-42.34553728010519
+people,"OLS, long minus OLS, short",like|5 or more people,-44.403630811081285,-46.69884329733704,-41.98941292436902
+people,"OLS, short + size minus OLS, short",exclusion,-6.7862048440419755,-7.415761373938256,-6.182320101555906
+people,"OLS, short + size minus OLS, short",inclusion,-6.779605282933595,-7.402801486171518,-6.143287397755053
+people,"OLS, short + size minus OLS, short",missed_extreme,-5.390415107964838,-6.910284837320391,-3.856798142673134
+people,"OLS, short + size minus OLS, short",gap_of_missed,-1.1083072473881472,-1.5329723504771469,-0.5720161469727794
+people,"OLS, short + size minus OLS, short",raw|Woman head,-5.555701173322198,-6.947635285306311,-3.672384498550074
+people,"OLS, short + size minus OLS, short",raw|Man head,-7.2881189336947045,-8.188087777553037,-6.529316560006328
+people,"OLS, short + size minus OLS, short",raw|Indigenous,1.8997313367312287,0.34600548252560936,3.448754706241337
+people,"OLS, short + size minus OLS, short",raw|Not Indigenous,-8.577471809523715,-9.381158289657556,-7.799977999563612
+people,"OLS, short + size minus OLS, short","raw|Indigenous, self-identified",-0.6985410254430633,-2.187841826166985,0.25319326199904346
+people,"OLS, short + size minus OLS, short","raw|Not, self-identified",-10.148659136177102,-10.994881128834313,-8.96796614357955
+people,"OLS, short + size minus OLS, short",raw|Rural,0.907471774913013,0.016654542487053996,1.747881682021392
+people,"OLS, short + size minus OLS, short",raw|Urban,-9.97527198474284,-10.910574079681552,-9.004437014816268
+people,"OLS, short + size minus OLS, short",raw|Head 65 or over,-0.6339524024323175,-3.0039901001418534,1.522996061165894
+people,"OLS, short + size minus OLS, short",raw|Head under 65,-8.052469526172501,-8.831548383906336,-7.334559095203572
+people,"OLS, short + size minus OLS, short",raw|1 to 2 people,32.030215758227364,30.04774531734736,33.88639310196444
+people,"OLS, short + size minus OLS, short",raw|3 to 4 people,-2.297541537510135,-3.166862457741924,-0.9485824207903343
+people,"OLS, short + size minus OLS, short",raw|5 or more people,-16.356765444039823,-17.68320820370408,-15.399170117509842
+people,"OLS, short + size minus OLS, short",gap|Woman head,1.7324177603725062,-0.27461164240049113,4.176418896196839
+people,"OLS, short + size minus OLS, short",like|Woman head,1.69051503076804,-0.30635387892651295,4.065728891177737
+people,"OLS, short + size minus OLS, short",gap|Indigenous,10.477203146254944,8.581230436592804,12.45392079674887
+people,"OLS, short + size minus OLS, short",like|Indigenous,11.094470674729166,8.812468138897394,13.404016577080558
+people,"OLS, short + size minus OLS, short","gap|Indigenous, self-identified",9.450118110734039,7.07917490937815,10.972429035568187
+people,"OLS, short + size minus OLS, short","like|Indigenous, self-identified",9.493079548700681,7.02950503263758,11.139391506112775
+people,"OLS, short + size minus OLS, short",gap|Rural,10.882743759655856,9.448617165987567,12.250545257706523
+people,"OLS, short + size minus OLS, short",like|Rural,10.7048411843916,9.228365213735007,12.109269842765608
+people,"OLS, short + size minus OLS, short",gap|Head 65 or over,7.418517123740184,4.986167581527283,9.71958713052716
+people,"OLS, short + size minus OLS, short",like|Head 65 or over,7.479340778410062,4.936464473240234,9.809475472437741
+people,"OLS, short + size minus OLS, short",gap|5 or more people,-48.38698120226719,-50.551142856825976,-46.13714953886412
+people,"OLS, short + size minus OLS, short",like|5 or more people,-48.326605499588474,-50.596250905526375,-46.188031010712315
+people,"OLS, short + size minus AMAI points",exclusion,-8.27532367180811,-8.883007360334554,-7.64066429893071
+people,"OLS, short + size minus AMAI points",inclusion,-8.267275947709187,-8.933103284568876,-7.57518620861766
+people,"OLS, short + size minus AMAI points",missed_extreme,-5.8927469275651205,-7.340799998979135,-4.413796012918062
+people,"OLS, short + size minus AMAI points",gap_of_missed,-1.060837839420433,-1.494896343672236,-0.5658089913102121
+people,"OLS, short + size minus AMAI points",raw|Woman head,-5.133412285094558,-6.906520751737341,-3.056171498562807
+people,"OLS, short + size minus AMAI points",raw|Man head,-9.556887986451258,-10.495110902337816,-8.671472900807961
+people,"OLS, short + size minus AMAI points",raw|Indigenous,-5.969687225590805,-7.51344390423095,-4.404800150807719
+people,"OLS, short + size minus AMAI points",raw|Not Indigenous,-8.750806143077213,-9.523416762785269,-7.9137186503252055
+people,"OLS, short + size minus AMAI points","raw|Indigenous, self-identified",-6.891314946613818,-8.291984652489685,-5.610594097765584
+people,"OLS, short + size minus AMAI points","raw|Not, self-identified",-9.039765700318988,-9.941847100961093,-7.8423399227621955
+people,"OLS, short + size minus AMAI points",raw|Rural,-4.6567503924640725,-5.828354482961654,-3.5032141882775307
+people,"OLS, short + size minus AMAI points",raw|Urban,-9.775240254335557,-10.605537045513687,-8.882318572805259
+people,"OLS, short + size minus AMAI points",raw|Head 65 or over,-2.3659624863537694,-5.04294472418584,0.0861395556913364
+people,"OLS, short + size minus AMAI points",raw|Head under 65,-9.491596156416371,-10.280018612235127,-8.668534056909595
+people,"OLS, short + size minus AMAI points",raw|1 to 2 people,51.87188455613148,49.917005912414815,53.74295100829537
+people,"OLS, short + size minus AMAI points",raw|3 to 4 people,4.655271700329919,3.6589787238413325,5.900240267729126
+people,"OLS, short + size minus AMAI points",raw|5 or more people,-27.245817794417327,-28.5051018918885,-26.255590085437895
+people,"OLS, short + size minus AMAI points",gap|Woman head,4.4234757013567005,2.057272879204159,7.164864711347942
+people,"OLS, short + size minus AMAI points",like|Woman head,4.501696260374203,2.1508056292900406,7.128471336416171
+people,"OLS, short + size minus AMAI points",gap|Indigenous,2.7811189174864097,0.8952222323817829,4.739474731598944
+people,"OLS, short + size minus AMAI points",like|Indigenous,2.3499967123200314,0.25759336480082423,4.485407825574678
+people,"OLS, short + size minus AMAI points","gap|Indigenous, self-identified",2.14845075370517,-0.13246458249798373,3.901681373961643
+people,"OLS, short + size minus AMAI points","like|Indigenous, self-identified",1.9133007100008363,-0.30928390645423826,3.6984332169718717
+people,"OLS, short + size minus AMAI points",gap|Rural,5.118489861871485,3.3337440055571514,6.741892766947433
+people,"OLS, short + size minus AMAI points",like|Rural,4.7742036423287075,2.9206935967218657,6.457961545746695
+people,"OLS, short + size minus AMAI points",gap|Head 65 or over,7.1256336700626015,4.052586348646236,9.879300768517588
+people,"OLS, short + size minus AMAI points",like|Head 65 or over,7.236691668742502,4.3622685537382875,10.02953800011828
+people,"OLS, short + size minus AMAI points",gap|5 or more people,-79.1177023505488,-81.50501536347318,-76.84535046002809
+people,"OLS, short + size minus AMAI points",like|5 or more people,-79.2465966391904,-81.71650252684931,-76.95574733018964
+people,"OLS, long minus OLS, short + size",exclusion,-1.164410758857663,-1.6340576534538467,-0.6987991352894918
+people,"OLS, long minus OLS, short + size",inclusion,-1.1632783733587146,-1.6200622070274509,-0.7018784170067112
+people,"OLS, long minus OLS, short + size",missed_extreme,-2.699878054251247,-3.5339529615446437,-1.9024376684708295
+people,"OLS, long minus OLS, short + size",gap_of_missed,-1.020195097639835,-1.3795430750942974,-0.71166030814528
+people,"OLS, long minus OLS, short + size",raw|Woman head,0.3982815354242959,-0.6058802333032745,1.3864324109863544
+people,"OLS, long minus OLS, short + size",raw|Man head,-1.801822331821974,-2.380609972556518,-1.171679718643449
+people,"OLS, long minus OLS, short + size",raw|Indigenous,-5.178832142744655,-6.463549101913618,-4.019736536528671
+people,"OLS, long minus OLS, short + size",raw|Not Indigenous,-0.3365321904659524,-0.8465811235534852,0.20493780898739547
+people,"OLS, long minus OLS, short + size","raw|Indigenous, self-identified",-4.056885244581117,-4.8273762128757625,-3.147113296657008
+people,"OLS, long minus OLS, short + size","raw|Not, self-identified",0.4332157755935455,-0.26170495533123395,1.0201464980321664
+people,"OLS, long minus OLS, short + size",raw|Rural,-7.671759121735445,-8.222505915004344,-6.931531176492775
+people,"OLS, long minus OLS, short + size",raw|Urban,1.5329174321946226,0.8720524084778646,2.1626091823588616
+people,"OLS, long minus OLS, short + size",raw|Head 65 or over,4.710781795760884,3.1056474346230174,6.615366918334834
+people,"OLS, long minus OLS, short + size",raw|Head under 65,-2.3736506109667204,-2.903841087021661,-1.891111743025976
+people,"OLS, long minus OLS, short + size",raw|1 to 2 people,-3.9647133597267583,-5.440225860868919,-2.4529109454679
+people,"OLS, long minus OLS, short + size",raw|3 to 4 people,-1.5062050951950923,-2.7849501043560303,-0.8327304131886675
+people,"OLS, long minus OLS, short + size",raw|5 or more people,-0.46151529367686805,-1.0324738746290967,0.5152441015336219
+people,"OLS, long minus OLS, short + size",gap|Woman head,2.20010386724627,1.026396778919835,3.4475590064886945
+people,"OLS, long minus OLS, short + size",like|Woman head,2.1695978221532926,1.0166989028791973,3.3968777724355266
+people,"OLS, long minus OLS, short + size",gap|Indigenous,-4.8422999522787045,-6.338536813330191,-3.4920639810591876
+people,"OLS, long minus OLS, short + size",like|Indigenous,-5.4360274124973955,-7.246739505187404,-3.756659039561017
+people,"OLS, long minus OLS, short + size","gap|Indigenous, self-identified",-4.490101020174663,-5.510181714258813,-3.1806321554514434
+people,"OLS, long minus OLS, short + size","like|Indigenous, self-identified",-4.312434242773438,-5.329408216296318,-2.8872788979517794
+people,"OLS, long minus OLS, short + size",gap|Rural,-9.204676553930067,-10.073361310257159,-8.078872086843965
+people,"OLS, long minus OLS, short + size",like|Rural,-9.554652311526421,-10.450022351263318,-8.387383780993549
+people,"OLS, long minus OLS, short + size",gap|Head 65 or over,7.084432406727604,5.361326953174185,9.184478715162621
+people,"OLS, long minus OLS, short + size",like|Head 65 or over,6.909818318121054,5.249274355694382,8.820928528571452
+people,"OLS, long minus OLS, short + size",gap|5 or more people,3.5031980660498903,1.9542904652738595,5.382353900316496
+people,"OLS, long minus OLS, short + size",like|5 or more people,3.922974688507189,2.3409704385847907,5.701054898778565
+people,"OLS, long minus AMAI points",exclusion,-9.439734430665773,-10.12191083608129,-8.764195680198242
+people,"OLS, long minus AMAI points",inclusion,-9.430554321067902,-10.142100436038893,-8.720207270453612
+people,"OLS, long minus AMAI points",missed_extreme,-8.592624981816368,-10.194694952590622,-7.017816067687607
+people,"OLS, long minus AMAI points",gap_of_missed,-2.081032937060268,-2.553569420296129,-1.517703128123957
+people,"OLS, long minus AMAI points",raw|Woman head,-4.735130749670262,-6.406112529887425,-2.5485236494036134
+people,"OLS, long minus AMAI points",raw|Man head,-11.358710318273232,-12.33124184568316,-10.35442686968767
+people,"OLS, long minus AMAI points",raw|Indigenous,-11.14851936833546,-13.0790396439557,-9.457302196528067
+people,"OLS, long minus AMAI points",raw|Not Indigenous,-9.087338333543165,-9.895047029336544,-8.24214996992164
+people,"OLS, long minus AMAI points","raw|Indigenous, self-identified",-10.948200191194935,-12.352940857660013,-9.617646426822294
+people,"OLS, long minus AMAI points","raw|Not, self-identified",-8.606549924725442,-9.67524553573214,-7.461780310805394
+people,"OLS, long minus AMAI points",raw|Rural,-12.328509514199517,-13.494688099026684,-11.0520891771715
+people,"OLS, long minus AMAI points",raw|Urban,-8.242322822140935,-9.157543889975674,-7.28416283076063
+people,"OLS, long minus AMAI points",raw|Head 65 or over,2.3448193094071144,-0.07102519021078026,4.68215129117875
+people,"OLS, long minus AMAI points",raw|Head under 65,-11.865246767383091,-12.621773743564015,-11.018797079786458
+people,"OLS, long minus AMAI points",raw|1 to 2 people,47.90717119640472,45.75369278393548,49.979146683147604
+people,"OLS, long minus AMAI points",raw|3 to 4 people,3.149066605134827,2.054991725297041,4.114432697831577
+people,"OLS, long minus AMAI points",raw|5 or more people,-27.707333088094195,-28.914369266059953,-26.47773887303434
+people,"OLS, long minus AMAI points",gap|Woman head,6.62357956860297,4.305662938572908,9.309147093333085
+people,"OLS, long minus AMAI points",like|Woman head,6.671294082527496,4.533033423742103,9.328467403272866
+people,"OLS, long minus AMAI points",gap|Indigenous,-2.0611810347922948,-4.403265196939508,-0.04934011837257476
+people,"OLS, long minus AMAI points",like|Indigenous,-3.086030700177364,-5.689992748898136,-0.8828851362047431
+people,"OLS, long minus AMAI points","gap|Indigenous, self-identified",-2.341650266469493,-4.592084835882978,-0.29387748794894974
+people,"OLS, long minus AMAI points","like|Indigenous, self-identified",-2.399133532772602,-4.530292339957392,-0.23686009294329735
+people,"OLS, long minus AMAI points",gap|Rural,-4.0861866920585825,-5.769684664621915,-2.2209242251641848
+people,"OLS, long minus AMAI points",like|Rural,-4.780448669197714,-6.452041550540037,-2.928535120187155
+people,"OLS, long minus AMAI points",gap|Head 65 or over,14.210066076790206,11.46490550255084,16.770057954544875
+people,"OLS, long minus AMAI points",like|Head 65 or over,14.146509986863556,11.494542406059372,16.73907782256804
+people,"OLS, long minus AMAI points",gap|5 or more people,-75.6145042844989,-78.09410142682114,-72.85581825245231
+people,"OLS, long minus AMAI points",like|5 or more people,-75.32362195068322,-77.77234670944489,-72.56010044995179
+people,"Boosting, long minus Boosting, short",exclusion,-8.403165436971506,-9.050181464803737,-7.687228927883327
+people,"Boosting, long minus Boosting, short",inclusion,-8.394993387191185,-9.037011343313742,-7.684823657964244
+people,"Boosting, long minus Boosting, short",missed_extreme,-8.356471655356298,-9.931676859641215,-6.925136157447445
+people,"Boosting, long minus Boosting, short",gap_of_missed,-2.2171497649356553,-2.7217543490750478,-1.6860821321793367
+people,"Boosting, long minus Boosting, short",raw|Woman head,-3.582064581988064,-5.364817705543772,-1.7494202626793456
+people,"Boosting, long minus Boosting, short",raw|Man head,-10.369659730594826,-11.353052038123185,-9.49087893896951
+people,"Boosting, long minus Boosting, short",raw|Indigenous,-4.588219592713987,-6.177285334656572,-3.0726465974226778
+people,"Boosting, long minus Boosting, short",raw|Not Indigenous,-9.189906937680078,-10.05749011106305,-8.378825632449797
+people,"Boosting, long minus Boosting, short","raw|Indigenous, self-identified",-6.101023428607448,-7.53363320152636,-4.805628082727401
+people,"Boosting, long minus Boosting, short","raw|Not, self-identified",-9.674728307029916,-10.753362572404168,-8.493482336109622
+people,"Boosting, long minus Boosting, short",raw|Rural,-6.2008149916629005,-7.128285205387002,-5.319154521890769
+people,"Boosting, long minus Boosting, short",raw|Urban,-9.316050626366902,-10.361784646051708,-8.333929069873369
+people,"Boosting, long minus Boosting, short",raw|Head 65 or over,7.447384451465098,5.1533329786449595,9.489343937765456
+people,"Boosting, long minus Boosting, short",raw|Head under 65,-11.665546444020023,-12.481459596549108,-10.797637591661863
+people,"Boosting, long minus Boosting, short",raw|1 to 2 people,25.56682774413911,23.209953278225168,27.447241667260954
+people,"Boosting, long minus Boosting, short",raw|3 to 4 people,-4.174158371375839,-5.436348938750881,-2.820140896103388
+people,"Boosting, long minus Boosting, short",raw|5 or more people,-16.987218537308184,-18.304971258712275,-15.750664872773271
+people,"Boosting, long minus Boosting, short",gap|Woman head,6.787595148606762,4.384835683882457,9.086441890385634
+people,"Boosting, long minus Boosting, short",like|Woman head,6.689533674638298,4.293950729768137,8.995438754937338
+people,"Boosting, long minus Boosting, short",gap|Indigenous,4.601687344966095,2.7078187101110855,6.549371036694264
+people,"Boosting, long minus Boosting, short",like|Indigenous,3.923445578232535,1.567323475275559,6.270061568578208
+people,"Boosting, long minus Boosting, short","gap|Indigenous, self-identified",3.5737048784224683,1.4556925476826132,5.598686212391651
+people,"Boosting, long minus Boosting, short","like|Indigenous, self-identified",3.611735330549621,1.5276969246589955,5.706271420426378
+people,"Boosting, long minus Boosting, short",gap|Rural,3.115235634704,1.6361330192199548,4.757846829576297
+people,"Boosting, long minus Boosting, short",like|Rural,2.631037321599024,1.1335762684177575,4.2635053851070825
+people,"Boosting, long minus Boosting, short",gap|Head 65 or over,19.11293089548512,16.401363491875806,21.38246237991392
+people,"Boosting, long minus Boosting, short",like|Head 65 or over,19.003257098110126,16.394874380368332,21.152719850906493
+people,"Boosting, long minus Boosting, short",gap|5 or more people,-42.5540462814473,-44.8412663555596,-39.81181907922789
+people,"Boosting, long minus Boosting, short",like|5 or more people,-42.06308082351628,-44.1543186414984,-39.319905727854724
+people,"Boosting, long minus OLS, long",exclusion,-0.6955323854616395,-1.0317638277085117,-0.33669294863707333
+people,"Boosting, long minus OLS, long",inclusion,-0.694855982584599,-1.0327365727894138,-0.3394430159612126
+people,"Boosting, long minus OLS, long",missed_extreme,-0.9903163634073877,-1.604566972443941,-0.32880450827628327
+people,"Boosting, long minus OLS, long",gap_of_missed,-0.3378203757365803,-0.584798687585608,-0.08689800801932322
+people,"Boosting, long minus OLS, long",raw|Woman head,0.6468674309982845,-0.2523430098690699,1.5752684526700957
+people,"Boosting, long minus OLS, long",raw|Man head,-1.243088152958336,-1.6928396139399466,-0.7973049423913857
+people,"Boosting, long minus OLS, long",raw|Indigenous,-0.44479434532185635,-1.443498965031092,0.37269756909797513
+people,"Boosting, long minus OLS, long",raw|Not Indigenous,-0.7472411200118927,-1.1738881516683637,-0.28520743701073115
+people,"Boosting, long minus OLS, long","raw|Indigenous, self-identified",-0.47018599427494934,-1.1893695527212347,0.1792607995481057
+people,"Boosting, long minus OLS, long","raw|Not, self-identified",-0.8199999912364362,-1.3209397026571188,-0.2977992712070374
+people,"Boosting, long minus OLS, long",raw|Rural,0.09132349716904464,-0.38401772330476913,0.4428052484261669
+people,"Boosting, long minus OLS, long",raw|Urban,-1.0216880538169235,-1.492450648839308,-0.437581284842382
+people,"Boosting, long minus OLS, long",raw|Head 65 or over,0.6246916802842506,-0.7052977764681724,1.8436764855641243
+people,"Boosting, long minus OLS, long",raw|Head under 65,-0.9672626375634863,-1.3301480330927806,-0.5440406082116404
+people,"Boosting, long minus OLS, long",raw|1 to 2 people,-4.176200318273558,-5.188729734400616,-3.2886979514309704
+people,"Boosting, long minus OLS, long",raw|3 to 4 people,-0.8125577627852394,-1.400327635493149,-0.17388058679270843
+people,"Boosting, long minus OLS, long",raw|5 or more people,-0.03516149583390771,-0.6766515372694805,0.5969750973698199
+people,"Boosting, long minus OLS, long",gap|Woman head,1.8899555839566204,0.7515018863094616,3.090977807817791
+people,"Boosting, long minus OLS, long",like|Woman head,1.833779702186547,0.69053065758196,2.9852568487566744
+people,"Boosting, long minus OLS, long",gap|Indigenous,0.30244677469003634,-0.9299841170155602,1.3930406586019033
+people,"Boosting, long minus OLS, long",like|Indigenous,0.17427037051231764,-1.3927018510303748,1.6717308373796747
+people,"Boosting, long minus OLS, long","gap|Indigenous, self-identified",0.34981399696148685,-0.6478277072007034,1.271092740659692
+people,"Boosting, long minus OLS, long","like|Indigenous, self-identified",0.3641131665683872,-0.6389895160540097,1.4163525908707661
+people,"Boosting, long minus OLS, long",gap|Rural,1.1130115509859664,0.2485084074913962,1.7324936211988082
+people,"Boosting, long minus OLS, long",like|Rural,1.1903919876689812,0.3094104644478292,1.8433941422870115
+people,"Boosting, long minus OLS, long",gap|Head 65 or over,1.5919543178477369,0.062279528004373426,2.9565659816179664
+people,"Boosting, long minus OLS, long",like|Head 65 or over,1.532608534910672,0.008691112991789318,2.8245314279535796
+people,"Boosting, long minus OLS, long",gap|5 or more people,4.141038822439647,3.1009363054096477,5.363510561840129
+people,"Boosting, long minus OLS, long",like|5 or more people,4.140666825100183,3.106594115964103,5.327023032580361
+households,"OLS, short minus AMAI points",exclusion,-3.857316870905507,-4.505166888412492,-3.178221007249119
+households,"OLS, short minus AMAI points",inclusion,-3.8573168709054855,-4.505166888412557,-3.178221007249153
+households,"OLS, short minus AMAI points",missed_extreme,-3.448538539104433,-4.727008748096649,-1.9032051896110702
+households,"OLS, short minus AMAI points",gap_of_missed,-0.2593522274755742,-0.6042443142828208,0.16211213615090217
+households,"OLS, short minus AMAI points",raw|Woman head,0.3075459309466595,-1.1679350724547315,1.7650286694727066
+households,"OLS, short minus AMAI points",raw|Man head,-5.825562069941014,-6.536782752917987,-5.071949384248842
+households,"OLS, short minus AMAI points",raw|Indigenous,-9.661801356552516,-11.250321811859875,-8.239924924584743
+households,"OLS, short minus AMAI points",raw|Not Indigenous,-2.751841802458692,-3.519878745703927,-1.9593577877782316
+households,"OLS, short minus AMAI points","raw|Indigenous, self-identified",-8.121609196363817,-9.245774518001737,-6.898380104325053
+households,"OLS, short minus AMAI points","raw|Not, self-identified",-1.5738166474709772,-2.607743278395737,-0.5519332170751826
+households,"OLS, short minus AMAI points",raw|Rural,-9.304437255574534,-10.386108311611174,-8.0548946699255
+households,"OLS, short minus AMAI points",raw|Urban,-1.625227920745779,-2.6136228228695386,-0.6820828017861381
+households,"OLS, short minus AMAI points",raw|Head 65 or over,2.813884010376576,0.4003073447493139,4.334018027262701
+households,"OLS, short minus AMAI points",raw|Head under 65,-5.643400381488753,-6.289753775356117,-4.736646536545289
+households,"OLS, short minus AMAI points",raw|1 to 2 people,17.277755725588918,15.759931810575951,18.79297210816908
+households,"OLS, short minus AMAI points",raw|3 to 4 people,-2.4767631064963282,-3.561586097989615,-1.2207207254921162
+households,"OLS, short minus AMAI points",raw|5 or more people,-17.861665615188528,-19.228709391941134,-16.434581725870284
+households,"OLS, short minus AMAI points",gap|Woman head,6.133108000887674,4.366586795835738,7.799452651322548
+households,"OLS, short minus AMAI points",like|Woman head,6.185435292643717,4.4648800058672355,7.819964941719809
+households,"OLS, short minus AMAI points",gap|Indigenous,-6.909959554093824,-8.866999039305467,-5.0898185883602105
+households,"OLS, short minus AMAI points",like|Indigenous,-6.87635618765777,-9.148805340026238,-5.03281406049425
+households,"OLS, short minus AMAI points","gap|Indigenous, self-identified",-6.54779254889284,-8.333907617445124,-4.641365513132268
+households,"OLS, short minus AMAI points","like|Indigenous, self-identified",-6.628734943197223,-8.428039926162016,-4.744984781309425
+households,"OLS, short minus AMAI points",gap|Rural,-7.679209334828755,-9.364897019963866,-5.847748970343073
+households,"OLS, short minus AMAI points",like|Rural,-7.874991450158646,-9.580009156756299,-6.096832486956012
+households,"OLS, short minus AMAI points",gap|Head 65 or over,8.457284391865329,5.668783218182469,10.195420163082717
+households,"OLS, short minus AMAI points",like|Head 65 or over,8.490660051975894,5.757441720465588,10.107357575527033
+households,"OLS, short minus AMAI points",gap|5 or more people,-35.139421340777446,-37.108027538926265,-33.12593631589275
+households,"OLS, short minus AMAI points",like|5 or more people,-35.241989912173636,-37.254152525917355,-33.23030767302393
+households,"Boosting, short minus OLS, short",exclusion,-0.2367865788265462,-0.4750952988744002,0.05845371589608645
+households,"Boosting, short minus OLS, short",inclusion,-0.2367865788265675,-0.4750952988743782,0.05845371589611381
+households,"Boosting, short minus OLS, short",missed_extreme,-0.8575298342546382,-1.4907125306841105,-0.18818216439560168
+households,"Boosting, short minus OLS, short",gap_of_missed,-0.10040130062920838,-0.24834539232221564,0.07073839038497769
+households,"Boosting, short minus OLS, short",raw|Woman head,-0.15364757066667067,-0.8276339246520998,0.6132798402864804
+households,"Boosting, short minus OLS, short",raw|Man head,-0.276076697480768,-0.6203479019933198,0.07218449537582194
+households,"Boosting, short minus OLS, short",raw|Indigenous,-0.21909512700176137,-0.9538525860153789,0.3406656390819441
+households,"Boosting, short minus OLS, short",raw|Not Indigenous,-0.24015594934779472,-0.5269567442232251,0.12318104764085326
+households,"Boosting, short minus OLS, short","raw|Indigenous, self-identified",0.02148189104743281,-0.4932930578974898,0.5048030836422619
+households,"Boosting, short minus OLS, short","raw|Not, self-identified",-0.37508762942349705,-0.7360879778635331,0.05917142976119091
+households,"Boosting, short minus OLS, short",raw|Rural,-0.19863823356533672,-0.7485182392122709,0.05031610660407082
+households,"Boosting, short minus OLS, short",raw|Urban,-0.2524187833513736,-0.5627980138959872,0.22496017939506288
+households,"Boosting, short minus OLS, short",raw|Head 65 or over,-0.5489515854630653,-1.3083491518822865,0.8034014131531977
+households,"Boosting, short minus OLS, short",raw|Head under 65,-0.15321050596402586,-0.5052895416730262,0.0983167808383122
+households,"Boosting, short minus OLS, short",raw|1 to 2 people,-0.34027453209036906,-0.9152828610785146,0.6785402823053017
+households,"Boosting, short minus OLS, short",raw|3 to 4 people,-0.9180303783731389,-1.4827706369414315,-0.4583226038501979
+households,"Boosting, short minus OLS, short",raw|5 or more people,0.6174178051054824,0.07584303297998272,1.1808649290026894
+households,"Boosting, short minus OLS, short",gap|Woman head,0.12242912681409734,-0.666870508818703,1.096833181735778
+households,"Boosting, short minus OLS, short",like|Woman head,0.1125453270884833,-0.6797141932738111,1.1002589651933488
+households,"Boosting, short minus OLS, short",gap|Indigenous,0.021060822346029795,-0.8698194424951119,0.6239352620204972
+households,"Boosting, short minus OLS, short",like|Indigenous,0.07044984309774804,-0.8625294860284042,0.8086919395514423
+households,"Boosting, short minus OLS, short","gap|Indigenous, self-identified",0.39656952047092986,-0.37818009927227053,1.0119030893605014
+households,"Boosting, short minus OLS, short","like|Indigenous, self-identified",0.4682122928469177,-0.35294950188158064,1.115799518507611
+households,"Boosting, short minus OLS, short",gap|Rural,0.053780549786033305,-0.8012125480655703,0.4669354690496968
+households,"Boosting, short minus OLS, short",like|Rural,0.12644534877462377,-0.7859086825076971,0.5603812715353099
+households,"Boosting, short minus OLS, short",gap|Head 65 or over,-0.39574107949903947,-1.204068517871911,1.123985574132585
+households,"Boosting, short minus OLS, short",like|Head 65 or over,-0.47424107557873896,-1.299400523459071,1.0402871864419805
+households,"Boosting, short minus OLS, short",gap|5 or more people,0.9576923371958515,-0.23503965593441975,1.802362823118397
+households,"Boosting, short minus OLS, short",like|5 or more people,0.9718525215469569,-0.185952150566567,1.7932586168582787
+households,"OLS, long minus OLS, short",exclusion,-9.60888383017845,-10.286329901623686,-8.902088222181627
+households,"OLS, long minus OLS, short",inclusion,-9.60888383017847,-10.286329901623745,-8.902088222181595
+households,"OLS, long minus OLS, short",missed_extreme,-8.784033128969703,-10.486405243067045,-7.3001358417112145
+households,"OLS, long minus OLS, short",gap_of_missed,-1.4037926166808994,-1.8670537953151713,-0.9364847303390995
+households,"OLS, long minus OLS, short",raw|Woman head,-4.744419117974381,-6.236657951940828,-3.0706331379765666
+households,"OLS, long minus OLS, short",raw|Man head,-11.907749308151843,-12.903886315269732,-11.07419042333919
+households,"OLS, long minus OLS, short",raw|Indigenous,-6.169960430693333,-7.8015071392148085,-4.698664565247762
+households,"OLS, long minus OLS, short",raw|Not Indigenous,-10.2638333075747,-11.11470483915083,-9.371443555556889
+households,"OLS, long minus OLS, short","raw|Indigenous, self-identified",-6.635855567876359,-7.868463724533605,-5.45794359240809
+households,"OLS, long minus OLS, short","raw|Not, self-identified",-11.200920722375876,-12.249690729245142,-10.059078419209577
+households,"OLS, long minus OLS, short",raw|Rural,-8.00197432004899,-9.07013207545461,-6.979342937487379
+households,"OLS, long minus OLS, short",raw|Urban,-10.267353757070751,-11.265308486832001,-9.28617546036601
+households,"OLS, long minus OLS, short",raw|Head 65 or over,5.132389923818273,3.5476477515226117,7.2748200293654115
+households,"OLS, long minus OLS, short",raw|Head under 65,-13.555571457421244,-14.392765514414913,-12.854928142219116
+households,"OLS, long minus OLS, short",raw|1 to 2 people,21.686623213845806,19.980165954381338,23.53246041736746
+households,"OLS, long minus OLS, short",raw|3 to 4 people,-12.115256711320868,-13.434578822011643,-11.103708104811364
+households,"OLS, long minus OLS, short",raw|5 or more people,-25.045150266404193,-26.16833359390379,-23.59425099041509
+households,"OLS, long minus OLS, short",gap|Woman head,7.1633301901774615,5.291905421756381,9.287665931128736
+households,"OLS, long minus OLS, short",like|Woman head,7.09962806095097,5.266449484214683,9.251984173594817
+households,"OLS, long minus OLS, short",gap|Indigenous,4.093872876881363,2.1287632408223165,5.9145275641354225
+households,"OLS, long minus OLS, short",like|Indigenous,3.2697135653014513,1.0861200262163366,5.5978652352486185
+households,"OLS, long minus OLS, short","gap|Indigenous, self-identified",4.565065154499518,2.5962711350790273,6.393865066046857
+households,"OLS, long minus OLS, short","like|Indigenous, self-identified",4.578922674705584,2.6107167913461375,6.55349523359582
+households,"OLS, long minus OLS, short",gap|Rural,2.265379437021757,0.656137293562008,3.8607988421809183
+households,"OLS, long minus OLS, short",like|Rural,1.7843849195507175,0.17582012589040413,3.369163409713704
+households,"OLS, long minus OLS, short",gap|Head 65 or over,18.687961381239518,16.762044243622668,21.407894790934886
+households,"OLS, long minus OLS, short",like|Head 65 or over,18.551125749578638,16.606432152643045,21.25201918869327
+households,"OLS, long minus OLS, short",gap|5 or more people,-46.73177348025,-48.83716406359702,-44.3070545683806
+households,"OLS, long minus OLS, short",like|5 or more people,-46.52696705483814,-48.74312350396994,-44.18228441219067
+households,"OLS, short + size minus OLS, short",exclusion,-8.386592703760705,-9.057649539866437,-7.750578460473348
+households,"OLS, short + size minus OLS, short",inclusion,-8.386592703760712,-9.057649539866487,-7.750578460473294
+households,"OLS, short + size minus OLS, short",missed_extreme,-5.695407397229339,-7.334655090057142,-4.372158059183052
+households,"OLS, short + size minus OLS, short",gap_of_missed,-0.47408405678688936,-0.9090488958554408,-0.05220847735566742
+households,"OLS, short + size minus OLS, short",raw|Woman head,-4.335756984731965,-5.800572662093465,-2.8741607222763843
+households,"OLS, short + size minus OLS, short",raw|Man head,-10.300950591495756,-11.23412459103887,-9.508790347287507
+households,"OLS, short + size minus OLS, short",raw|Indigenous,0.8303481064544833,-0.7361092675042286,2.1582171722257177
+households,"OLS, short + size minus OLS, short",raw|Not Indigenous,-10.141976545036833,-10.921135304146693,-9.356214396020004
+households,"OLS, short + size minus OLS, short","raw|Indigenous, self-identified",-2.2673035431736324,-3.644644856676628,-1.1243996901716669
+households,"OLS, short + size minus OLS, short","raw|Not, self-identified",-11.663431414380568,-12.61766185194525,-10.670260405383484
+households,"OLS, short + size minus OLS, short",raw|Rural,0.936005708699664,-0.19577248056726487,1.9016755201619004
+households,"OLS, short + size minus OLS, short",raw|Urban,-12.206752243798782,-13.1197795847908,-11.264969724507923
+households,"OLS, short + size minus OLS, short",raw|Head 65 or over,0.8461867342890699,-0.9157056706322132,2.8808058934727914
+households,"OLS, short + size minus OLS, short",raw|Head under 65,-10.858488754353566,-11.675304670682442,-10.166191390712257
+households,"OLS, short + size minus OLS, short",raw|1 to 2 people,24.09459852191661,22.19513456444606,25.854319068777446
+households,"OLS, short + size minus OLS, short",raw|3 to 4 people,-10.806733369376921,-11.941266944394656,-9.839490608781459
+households,"OLS, short + size minus OLS, short",raw|5 or more people,-24.618737504454362,-25.690613861179838,-23.25830907564907
+households,"OLS, short + size minus OLS, short",gap|Woman head,5.9651936067637905,4.0366207226916915,7.971017053107623
+households,"OLS, short + size minus OLS, short",like|Woman head,5.954581768841344,4.0755449419690395,7.9257703436373586
+households,"OLS, short + size minus OLS, short",gap|Indigenous,10.972324651491316,9.018463901336384,12.636650922905988
+households,"OLS, short + size minus OLS, short",like|Indigenous,10.448778136481828,8.160081613832858,12.538841540601569
+households,"OLS, short + size minus OLS, short","gap|Indigenous, self-identified",9.396127871206936,7.388986299979862,11.130043250036648
+households,"OLS, short + size minus OLS, short","like|Indigenous, self-identified",9.130633064399941,7.120464802474634,10.905655832868275
+households,"OLS, short + size minus OLS, short",gap|Rural,13.142757952498446,11.513215179543474,14.705737224785183
+households,"OLS, short + size minus OLS, short",like|Rural,12.861724447210324,11.227513186816758,14.395250910658595
+households,"OLS, short + size minus OLS, short",gap|Head 65 or over,11.704675488642636,9.79079966459081,14.157901939746807
+households,"OLS, short + size minus OLS, short",like|Head 65 or over,11.731030569160552,9.825709611361537,14.233801216503547
+households,"OLS, short + size minus OLS, short",gap|5 or more people,-48.71333602637097,-51.02765138615538,-46.34655708039228
+households,"OLS, short + size minus OLS, short",like|5 or more people,-48.85332913686693,-51.183367645469986,-46.41504621210706
+households,"OLS, short + size minus AMAI points",exclusion,-12.243909574666212,-13.038714835787706,-11.438894052790493
+households,"OLS, short + size minus AMAI points",inclusion,-12.243909574666198,-13.038714835787774,-11.438894052790566
+households,"OLS, short + size minus AMAI points",missed_extreme,-9.143945936333772,-10.806787008425276,-7.3704421288454975
+households,"OLS, short + size minus AMAI points",gap_of_missed,-0.7334362842624635,-1.1637455303444204,-0.20418273603513948
+households,"OLS, short + size minus AMAI points",raw|Woman head,-4.028211053785306,-5.853399595993188,-2.0982875993912193
+households,"OLS, short + size minus AMAI points",raw|Man head,-16.12651266143677,-17.20518491327146,-15.100325663194004
+households,"OLS, short + size minus AMAI points",raw|Indigenous,-8.831453250098033,-10.622657578188605,-7.25527002236361
+households,"OLS, short + size minus AMAI points",raw|Not Indigenous,-12.893818347495525,-13.738573467186981,-11.878587476115396
+households,"OLS, short + size minus AMAI points","raw|Indigenous, self-identified",-10.38891273953745,-11.924758530853927,-9.174763582943184
+households,"OLS, short + size minus AMAI points","raw|Not, self-identified",-13.237248061851545,-14.194178194523579,-12.05298570994377
+households,"OLS, short + size minus AMAI points",raw|Rural,-8.36843154687487,-9.814930993038487,-7.016618192999498
+households,"OLS, short + size minus AMAI points",raw|Urban,-13.83198016454456,-14.919212030280724,-12.668344191898887
+households,"OLS, short + size minus AMAI points",raw|Head 65 or over,3.6600707446656457,1.2085985197673654,5.826022388257986
+households,"OLS, short + size minus AMAI points",raw|Head under 65,-16.50188913584232,-17.33602615078035,-15.55576666824854
+households,"OLS, short + size minus AMAI points",raw|1 to 2 people,41.37235424750553,39.5348841949127,43.05615025768426
+households,"OLS, short + size minus AMAI points",raw|3 to 4 people,-13.28349647587325,-14.561099254989081,-12.298995224885562
+households,"OLS, short + size minus AMAI points",raw|5 or more people,-42.48040311964289,-43.80675078478354,-40.783720882574734
+households,"OLS, short + size minus AMAI points",gap|Woman head,12.098301607651464,9.7832284072508,14.438861208892591
+households,"OLS, short + size minus AMAI points",like|Woman head,12.14001706148506,9.856439021191681,14.418849697015638
+households,"OLS, short + size minus AMAI points",gap|Indigenous,4.0623650973974925,1.9199402277681301,5.988868641128013
+households,"OLS, short + size minus AMAI points",like|Indigenous,3.572421948824058,1.126598628076533,5.621169621222549
+households,"OLS, short + size minus AMAI points","gap|Indigenous, self-identified",2.848335322314096,0.7511475375377425,4.608094509445486
+households,"OLS, short + size minus AMAI points","like|Indigenous, self-identified",2.501898121202718,0.33464819168728194,4.283064981416842
+households,"OLS, short + size minus AMAI points",gap|Rural,5.463548617669691,3.4026324331598183,7.391215639854579
+households,"OLS, short + size minus AMAI points",like|Rural,4.9867329970516785,2.8753019174563814,6.833401362670772
+households,"OLS, short + size minus AMAI points",gap|Head 65 or over,20.161959880507965,17.346353300957045,22.662889388010097
+households,"OLS, short + size minus AMAI points",like|Head 65 or over,20.221690621136446,17.49610558060464,22.64384480065683
+households,"OLS, short + size minus AMAI points",gap|5 or more people,-83.85275736714841,-86.0864945084997,-81.16175675886201
+households,"OLS, short + size minus AMAI points",like|5 or more people,-84.09531904904057,-86.31547467139502,-81.34797400245571
+households,"OLS, long minus OLS, short + size",exclusion,-1.222291126417744,-1.6764231645967955,-0.7691518533035308
+households,"OLS, long minus OLS, short + size",inclusion,-1.2222911264177583,-1.676423164597058,-0.7691518533034197
+households,"OLS, long minus OLS, short + size",missed_extreme,-3.0886257317403647,-3.9181306546460144,-2.0916725899026165
+households,"OLS, long minus OLS, short + size",gap_of_missed,-0.92970855989401,-1.2096169513509527,-0.611526810379759
+households,"OLS, long minus OLS, short + size",raw|Woman head,-0.40866213324241585,-1.2362338170166518,0.6603236838125955
+households,"OLS, long minus OLS, short + size",raw|Man head,-1.6067987166560869,-2.2194520927394534,-1.068860396060274
+households,"OLS, long minus OLS, short + size",raw|Indigenous,-7.000308537147816,-7.96479818612858,-5.7977773523389695
+households,"OLS, long minus OLS, short + size",raw|Not Indigenous,-0.12185676253786681,-0.64868218079539,0.4076529514976253
+households,"OLS, long minus OLS, short + size","raw|Indigenous, self-identified",-4.368552024702726,-5.16665769647435,-3.5562610385933784
+households,"OLS, long minus OLS, short + size","raw|Not, self-identified",0.46251069200469175,-0.2384078971315979,1.0593619947213675
+households,"OLS, long minus OLS, short + size",raw|Rural,-8.937980028748655,-9.562239427106114,-8.033148246009567
+households,"OLS, long minus OLS, short + size",raw|Urban,1.939398486728031,1.269728793955051,2.486882690834584
+households,"OLS, long minus OLS, short + size",raw|Head 65 or over,4.286203189529203,3.0579163800863154,5.712316764059876
+households,"OLS, long minus OLS, short + size",raw|Head under 65,-2.6970827030676787,-3.263404659654463,-2.195914465969398
+households,"OLS, long minus OLS, short + size",raw|1 to 2 people,-2.407975308070803,-3.665158916827329,-0.9825043998977553
+households,"OLS, long minus OLS, short + size",raw|3 to 4 people,-1.3085233419439461,-2.210133598038354,-0.3278543984173991
+households,"OLS, long minus OLS, short + size",raw|5 or more people,-0.42641276194983035,-1.285540112424855,0.4354312704028433
+households,"OLS, long minus OLS, short + size",gap|Woman head,1.198136583413671,0.17872635751863425,2.6312773223559054
+households,"OLS, long minus OLS, short + size",like|Woman head,1.145046292109626,0.12061362570955439,2.539913380981126
+households,"OLS, long minus OLS, short + size",gap|Indigenous,-6.878451774609953,-8.088153884772003,-5.56855156070686
+households,"OLS, long minus OLS, short + size",like|Indigenous,-7.179064571180376,-8.526965341037817,-5.726676598725454
+households,"OLS, long minus OLS, short + size","gap|Indigenous, self-identified",-4.831062716707418,-5.917041563815593,-3.5773824915620462
+households,"OLS, long minus OLS, short + size","like|Indigenous, self-identified",-4.551710389694357,-5.673931661845958,-3.2931594204680703
+households,"OLS, long minus OLS, short + size",gap|Rural,-10.877378515476689,-11.785575355525395,-9.624966366677894
+households,"OLS, long minus OLS, short + size",like|Rural,-11.077339527659607,-11.96316811652835,-9.793026865803352
+households,"OLS, long minus OLS, short + size",gap|Head 65 or over,6.983285892596882,5.623419257722155,8.561888266366013
+households,"OLS, long minus OLS, short + size",like|Head 65 or over,6.820095180418086,5.418511073117573,8.352378032874322
+households,"OLS, long minus OLS, short + size",gap|5 or more people,1.9815625461209692,0.1691814342186563,3.4844195140376883
+households,"OLS, long minus OLS, short + size",like|5 or more people,2.326362082028794,0.4330362105822312,3.9192760979579786
+households,"OLS, long minus AMAI points",exclusion,-13.466200701083956,-14.238900001751748,-12.645089068057416
+households,"OLS, long minus AMAI points",inclusion,-13.466200701083956,-14.238900001751828,-12.645089068057452
+households,"OLS, long minus AMAI points",missed_extreme,-12.232571668074137,-13.808777458380614,-10.308984952881094
+households,"OLS, long minus AMAI points",gap_of_missed,-1.6631448441564736,-2.122895043182594,-1.0872790318674168
+households,"OLS, long minus AMAI points",raw|Woman head,-4.436873187027722,-6.088825263590994,-2.3800874799581333
+households,"OLS, long minus AMAI points",raw|Man head,-17.733311378092857,-18.881577128742748,-16.81360257336686
+households,"OLS, long minus AMAI points",raw|Indigenous,-15.83176178724585,-17.678065448565388,-14.048293561802252
+households,"OLS, long minus AMAI points",raw|Not Indigenous,-13.015675110033392,-13.867335293981608,-11.928007261157491
+households,"OLS, long minus AMAI points","raw|Indigenous, self-identified",-14.757464764240176,-16.189752634759795,-13.4097044229636
+households,"OLS, long minus AMAI points","raw|Not, self-identified",-12.774737369846854,-13.838818259741155,-11.45059651668218
+households,"OLS, long minus AMAI points",raw|Rural,-17.306411575623525,-18.6552962525431,-15.697874280495476
+households,"OLS, long minus AMAI points",raw|Urban,-11.89258167781653,-13.00006302678881,-10.626598870590275
+households,"OLS, long minus AMAI points",raw|Head 65 or over,7.946273934194849,5.433607820585172,10.006163946812537
+households,"OLS, long minus AMAI points",raw|Head under 65,-19.198971838909998,-20.020608601053002,-18.205925194458633
+households,"OLS, long minus AMAI points",raw|1 to 2 people,38.964378939434724,37.059374382652884,40.87526789883721
+households,"OLS, long minus AMAI points",raw|3 to 4 people,-14.592019817817196,-15.898111172743826,-13.517356001152795
+households,"OLS, long minus AMAI points",raw|5 or more people,-42.90681588159272,-44.28310824055859,-41.04882513802795
+households,"OLS, long minus AMAI points",gap|Woman head,13.296438191065135,11.32113953824917,15.825604295680238
+households,"OLS, long minus AMAI points",like|Woman head,13.285063353594687,11.312799148788951,15.875919216767924
+households,"OLS, long minus AMAI points",gap|Indigenous,-2.8160866772124606,-5.132288532351932,-0.7906699408915807
+households,"OLS, long minus AMAI points",like|Indigenous,-3.6066426223563184,-6.133696889812846,-1.3492925247217329
+households,"OLS, long minus AMAI points","gap|Indigenous, self-identified",-1.9827273943933221,-4.126254291146781,-0.05866632386896373
+households,"OLS, long minus AMAI points","like|Indigenous, self-identified",-2.049812268491639,-4.098487877474279,-0.19288013918522912
+households,"OLS, long minus AMAI points",gap|Rural,-5.413829897806998,-7.5851145285296635,-3.340984723371058
+households,"OLS, long minus AMAI points",like|Rural,-6.0906065306079284,-8.231450570174882,-4.035241207504089
+households,"OLS, long minus AMAI points",gap|Head 65 or over,27.145245773104847,24.318172474488094,29.37875233009884
+households,"OLS, long minus AMAI points",like|Head 65 or over,27.041785801554532,24.292303679911594,29.255276467847757
+households,"OLS, long minus AMAI points",gap|5 or more people,-81.87119482102744,-84.27976707177604,-78.89379500826311
+households,"OLS, long minus AMAI points",like|5 or more people,-81.76895696701177,-84.12299104329414,-78.94337622587626
+households,"Boosting, long minus Boosting, short",exclusion,-10.034553509466946,-10.734869760446706,-9.304741998576677
+households,"Boosting, long minus Boosting, short",inclusion,-10.034553509466939,-10.734869760446541,-9.304741998576851
+households,"Boosting, long minus Boosting, short",missed_extreme,-8.936447337696745,-10.544580093586797,-7.539760654685518
+households,"Boosting, long minus Boosting, short",gap_of_missed,-1.5729174711870648,-2.065164952737025,-1.1460359607335406
+households,"Boosting, long minus Boosting, short",raw|Woman head,-4.864069512884235,-6.3802740552306885,-3.2929331042559893
+households,"Boosting, long minus Boosting, short",raw|Man head,-12.478038634220198,-13.419089125976347,-11.64583167163916
+households,"Boosting, long minus Boosting, short",raw|Indigenous,-6.178192948879904,-7.65346450070955,-4.723937283671274
+households,"Boosting, long minus Boosting, short",raw|Not Indigenous,-10.769004685141901,-11.565746846390601,-9.942078792977965
+households,"Boosting, long minus Boosting, short","raw|Indigenous, self-identified",-7.007814011082935,-8.291517474925612,-5.890230290022065
+households,"Boosting, long minus Boosting, short","raw|Not, self-identified",-11.655352411919083,-12.64912067219102,-10.559485747100226
+households,"Boosting, long minus Boosting, short",raw|Rural,-7.816575297208567,-8.761550593595151,-6.639285358489966
+households,"Boosting, long minus Boosting, short",raw|Urban,-10.94342357468723,-11.941208667611386,-10.063632760861987
+households,"Boosting, long minus Boosting, short",raw|Head 65 or over,4.699585615201727,2.7127012766892973,6.502912626084322
+households,"Boosting, long minus Boosting, short",raw|Head under 65,-13.979330979299732,-14.760327984734687,-13.198144506598618
+households,"Boosting, long minus Boosting, short",raw|1 to 2 people,17.813457299683748,15.951570461319154,19.867029730641487
+households,"Boosting, long minus Boosting, short",raw|3 to 4 people,-11.066642322063373,-12.27697429252686,-9.960397209765942
+households,"Boosting, long minus Boosting, short",raw|5 or more people,-25.166001018981436,-26.497814194791342,-23.705468779532946
+households,"Boosting, long minus Boosting, short",gap|Woman head,7.613969121335963,5.668594998911439,9.722732036778856
+households,"Boosting, long minus Boosting, short",like|Woman head,7.54059388740388,5.657261172140997,9.653714387450167
+households,"Boosting, long minus Boosting, short",gap|Indigenous,4.590811736262001,2.869476234001208,6.388074941336698
+households,"Boosting, long minus Boosting, short",like|Indigenous,3.800022180341294,1.977372499861821,5.8995205899363015
+households,"Boosting, long minus Boosting, short","gap|Indigenous, self-identified",4.647538400836147,2.701934871985215,6.317962123182867
+households,"Boosting, long minus Boosting, short","like|Indigenous, self-identified",4.65000771178012,2.7114548817145563,6.370606038210813
+households,"Boosting, long minus Boosting, short",gap|Rural,3.126848277478665,1.6028483623864225,4.862484706181224
+households,"Boosting, long minus Boosting, short",like|Rural,2.692500800628352,1.1648065913433228,4.4690140635973075
+households,"Boosting, long minus Boosting, short",gap|Head 65 or over,18.67891659450146,16.38620480252378,20.734401174837735
+households,"Boosting, long minus Boosting, short",like|Head 65 or over,18.583435389779268,16.415426856341217,20.669914014743984
+households,"Boosting, long minus Boosting, short",gap|5 or more people,-42.97945831866518,-45.46715869724349,-40.43611369260242
+households,"Boosting, long minus Boosting, short",like|5 or more people,-42.76477289844136,-45.319412764698924,-40.328680281306696
+households,"Boosting, long minus OLS, long",exclusion,-0.6624562581150428,-0.9410335719809207,-0.34354671330030956
+households,"Boosting, long minus OLS, long",inclusion,-0.6624562581150357,-0.9410335719809879,-0.34354671330025094
+households,"Boosting, long minus OLS, long",missed_extreme,-1.0099440429816795,-1.464612000388647,-0.5186006071144756
+households,"Boosting, long minus OLS, long",gap_of_missed,-0.2695261551353738,-0.4932620339358479,-0.08550198309254697
+households,"Boosting, long minus OLS, long",raw|Woman head,-0.27329796557652486,-1.0906594389294137,0.48004167403710263
+households,"Boosting, long minus OLS, long",raw|Man head,-0.8463660235491233,-1.2466390679786596,-0.3908217763534658
+households,"Boosting, long minus OLS, long",raw|Indigenous,-0.22732764518833193,-0.924037880215643,0.34216969842558537
+households,"Boosting, long minus OLS, long",raw|Not Indigenous,-0.745327326914996,-1.1004221350326784,-0.339667236474486
+households,"Boosting, long minus OLS, long","raw|Indigenous, self-identified",-0.35047655215914375,-0.99771884049452,0.13852739814702494
+households,"Boosting, long minus OLS, long","raw|Not, self-identified",-0.8295193189667032,-1.2324468795282901,-0.3803111508912046
+households,"Boosting, long minus OLS, long",raw|Rural,-0.01323921072491352,-0.49985861173715,0.3289088158893057
+households,"Boosting, long minus OLS, long",raw|Urban,-0.928488600967853,-1.3086492403460326,-0.47773013665290476
+households,"Boosting, long minus OLS, long",raw|Head 65 or over,-0.9817558940796118,-1.900287319442595,-0.00044998802304246823
+households,"Boosting, long minus OLS, long",raw|Head under 65,-0.5769700278425134,-0.939167669283358,-0.1628810086048308
+households,"Boosting, long minus OLS, long",raw|1 to 2 people,-4.213440446252427,-4.935052753019818,-3.105502152386571
+households,"Boosting, long minus OLS, long",raw|3 to 4 people,0.13058401088435545,-0.4439260932997497,0.7158030647432281
+households,"Boosting, long minus OLS, long",raw|5 or more people,0.4965670525282384,-0.3447653660592496,1.0722784246537058
+households,"Boosting, long minus OLS, long",gap|Woman head,0.5730680579725984,-0.5227415169545028,1.485309884193329
+households,"Boosting, long minus OLS, long",like|Woman head,0.5535111535413932,-0.53605589499067,1.4619332602764434
+households,"Boosting, long minus OLS, long",gap|Indigenous,0.5179996817266677,-0.3725423597449768,1.3308691056947386
+households,"Boosting, long minus OLS, long",like|Indigenous,0.6007584581375909,-0.4832755870610431,1.5028995415383921
+households,"Boosting, long minus OLS, long","gap|Indigenous, self-identified",0.4790427668075594,-0.3690128392611018,1.181985198980326
+households,"Boosting, long minus OLS, long","like|Indigenous, self-identified",0.5392973299214532,-0.36735583086919865,1.248620022708652
+households,"Boosting, long minus OLS, long",gap|Rural,0.9152493902429413,0.1252937613417391,1.4520870941329558
+households,"Boosting, long minus OLS, long",like|Rural,1.0345612298522582,0.22731658812101527,1.5794943140582025
+households,"Boosting, long minus OLS, long",gap|Head 65 or over,-0.40478586623709845,-1.5335301340413467,0.7537670242476473
+households,"Boosting, long minus OLS, long",like|Head 65 or over,-0.44193143537810897,-1.5529045030198758,0.6764611061885987
+households,"Boosting, long minus OLS, long",gap|5 or more people,4.710007498780669,3.0743423512076973,5.737239274805912
+households,"Boosting, long minus OLS, long",like|5 or more people,4.734046677943738,3.099434094064441,5.76887297539227
+"people places, household errors","OLS, short minus AMAI points",exclusion,4.329006428982666,3.7079279164803967,4.9046178071795
+"people places, household errors","OLS, short minus AMAI points",inclusion,-4.62862801389106,-5.117657134139395,-4.099075487180653
+"people places, household errors","OLS, short minus AMAI points",missed_extreme,4.550243623429349,3.1729554870491894,5.797273958755115
+"people places, household errors","OLS, short minus AMAI points",gap_of_missed,0.678170431702295,0.2386269466008055,1.0750864415350125
+"people places, household errors","OLS, short minus AMAI points",raw|Woman head,8.094961388988615,6.679824640064393,9.483582728886452
+"people places, household errors","OLS, short minus AMAI points",raw|Man head,2.5492784709525935,1.8485762291755121,3.313967606498757
+"people places, household errors","OLS, short minus AMAI points",raw|Indigenous,-3.899992587186622,-5.105410338202354,-2.680609673572238
+"people places, household errors","OLS, short minus AMAI points",raw|Not Indigenous,5.896234883661592,5.147790291740564,6.6436470308162034
+"people places, household errors","OLS, short minus AMAI points","raw|Indigenous, self-identified",-1.0843808495620344,-1.9067102235347855,-0.04475906495509338
+"people places, household errors","OLS, short minus AMAI points","raw|Not, self-identified",7.227839369279707,6.232124104417277,8.101586987223035
+"people places, household errors","OLS, short minus AMAI points",raw|Rural,-1.6009985487448475,-2.4658705081379475,-0.8177287973047112
+"people places, household errors","OLS, short minus AMAI points",raw|Urban,6.758968987260495,5.893546005523455,7.592030713144711
+"people places, household errors","OLS, short minus AMAI points",raw|Head 65 or over,7.815601003567178,6.0405843139458835,9.461359856036044
+"people places, household errors","OLS, short minus AMAI points",raw|Head under 65,3.395538948603381,2.704555604792103,4.123635734561249
+"people places, household errors","OLS, short minus AMAI points",raw|1 to 2 people,20.989704286730614,19.37635886443039,22.666632860788244
+"people places, household errors","OLS, short minus AMAI points",raw|3 to 4 people,7.383100266745686,6.26293257019127,8.275333115702132
+"people places, household errors","OLS, short minus AMAI points",raw|5 or more people,-9.00032265698676,-9.84956008279226,-7.957258972537532
+"people places, household errors","OLS, short minus AMAI points",gap|Woman head,5.545682918036022,3.647895151304829,7.2923127879130165
+"people places, household errors","OLS, short minus AMAI points",like|Woman head,5.570327044161338,3.7194272180897596,7.316225867408959
+"people places, household errors","OLS, short minus AMAI points",gap|Indigenous,-9.796227470848212,-11.458185762638458,-8.12978967761005
+"people places, household errors","OLS, short minus AMAI points",like|Indigenous,-10.206277644917101,-12.043870239447427,-8.371886809451764
+"people places, household errors","OLS, short minus AMAI points","gap|Indigenous, self-identified",-8.312220218841741,-9.712255335496291,-6.5853025446704345
+"people places, household errors","OLS, short minus AMAI points","like|Indigenous, self-identified",-8.399875288219512,-9.81108383391253,-6.688546570644334
+"people places, household errors","OLS, short minus AMAI points",gap|Rural,-8.359967536005342,-9.654081662427522,-7.021827327215347
+"people places, household errors","OLS, short minus AMAI points",like|Rural,-8.394423071306225,-9.71889329182138,-7.004441550252103
+"people places, household errors","OLS, short minus AMAI points",gap|Head 65 or over,4.420062054963797,2.2476500482009527,6.4448610170187
+"people places, household errors","OLS, short minus AMAI points",like|Head 65 or over,4.4172665623467715,2.2838391151758715,6.341306443100129
+"people places, household errors","OLS, short minus AMAI points",gap|5 or more people,-29.990026943717375,-31.991780709187204,-27.890932110184064
+"people places, household errors","OLS, short minus AMAI points",like|5 or more people,-30.245449228031426,-32.238582542189974,-28.066446757621215
+"people places, household errors","Boosting, short minus OLS, short",exclusion,-0.6192044897721729,-0.968316886356716,-0.2738992654288412
+"people places, household errors","Boosting, short minus OLS, short",inclusion,-0.06689766457368762,-0.4167716619176643,0.22907453132288932
+"people places, household errors","Boosting, short minus OLS, short",missed_extreme,-1.0985678055342731,-1.801789793299479,-0.4702897262518736
+"people places, household errors","Boosting, short minus OLS, short",gap_of_missed,-0.22478553713099814,-0.4335931410138845,-0.04559875988974052
+"people places, household errors","Boosting, short minus OLS, short",raw|Woman head,-1.3017065075619954,-1.8303739446227225,-0.5017361639676707
+"people places, household errors","Boosting, short minus OLS, short",raw|Man head,-0.29666533692191877,-0.7694626113790672,0.07976336949103609
+"people places, household errors","Boosting, short minus OLS, short",raw|Indigenous,0.599330771214083,-0.08497303843272472,1.27564570859238
+"people places, household errors","Boosting, short minus OLS, short",raw|Not Indigenous,-0.8512768390694347,-1.2625072707392733,-0.42477165218064705
+"people places, household errors","Boosting, short minus OLS, short","raw|Indigenous, self-identified",0.48879355567872196,-0.08049586033563454,0.8790285929574491
+"people places, household errors","Boosting, short minus OLS, short","raw|Not, self-identified",-1.2125300854981234,-1.6527550655504721,-0.6696948444006562
+"people places, household errors","Boosting, short minus OLS, short",raw|Rural,-0.6529104170943931,-1.0719424128935278,-0.2928278434215512
+"people places, household errors","Boosting, short minus OLS, short",raw|Urban,-0.6053926731391854,-1.0808176210910865,-0.06607531398409175
+"people places, household errors","Boosting, short minus OLS, short",raw|Head 65 or over,-2.9784164100646606,-3.902894427285446,-2.160995343793791
+"people places, household errors","Boosting, short minus OLS, short",raw|Head under 65,0.012428342725606,-0.3655371645191579,0.428047740670716
+"people places, household errors","Boosting, short minus OLS, short",raw|1 to 2 people,-2.148495127541821,-3.221973748249294,-0.7691337932685208
+"people places, household errors","Boosting, short minus OLS, short",raw|3 to 4 people,-0.4520826819519428,-1.0634526386109002,0.1409300472574259
+"people places, household errors","Boosting, short minus OLS, short",raw|5 or more people,0.0831041814379887,-0.5231235435447447,0.5946719874075121
+"people places, household errors","Boosting, short minus OLS, short",gap|Woman head,-1.0050411706400766,-1.7534453228561346,0.039323402686201575
+"people places, household errors","Boosting, short minus OLS, short",like|Woman head,-1.0147638088417352,-1.7983064211056703,0.033115912535137376
+"people places, household errors","Boosting, short minus OLS, short",gap|Indigenous,1.4506076102835124,0.5316457300952159,2.3036179356112894
+"people places, household errors","Boosting, short minus OLS, short",like|Indigenous,1.8181998405543176,0.632971980316955,2.93212854106684
+"people places, household errors","Boosting, short minus OLS, short","gap|Indigenous, self-identified",1.7013236411768453,0.8958735632793114,2.3288716477065536
+"people places, household errors","Boosting, short minus OLS, short","like|Indigenous, self-identified",1.8095781542547016,0.945215087945912,2.462958664271244
+"people places, household errors","Boosting, short minus OLS, short",gap|Rural,-0.04751774395520414,-0.8190875860779655,0.5801428257371548
+"people places, household errors","Boosting, short minus OLS, short",like|Rural,-0.03768067347638748,-0.8258430538465135,0.6497996557048573
+"people places, household errors","Boosting, short minus OLS, short",gap|Head 65 or over,-2.9908447527902666,-4.050330039594199,-1.9915493754523177
+"people places, household errors","Boosting, short minus OLS, short",like|Head 65 or over,-2.978067616164381,-4.039350283184928,-1.974288110186477
+"people places, household errors","Boosting, short minus OLS, short",gap|5 or more people,2.23159930897981,0.4992052091437996,3.442601904572962
+"people places, household errors","Boosting, short minus OLS, short",like|5 or more people,2.250254722893054,0.49499231789369996,3.5107176205921484
+"people places, household errors","OLS, long minus OLS, short",exclusion,-0.5739511578873007,-1.266398446330914,0.05134376170984409
+"people places, household errors","OLS, long minus OLS, short",inclusion,-13.385238283105252,-14.11140255208963,-12.71665006133199
+"people places, household errors","OLS, long minus OLS, short",missed_extreme,-1.9054778800329863,-3.3989219472869725,-0.468317429231733
+"people places, household errors","OLS, long minus OLS, short",gap_of_missed,-1.1205352225301333,-1.5677386050293454,-0.6503874707425514
+"people places, household errors","OLS, long minus OLS, short",raw|Woman head,4.78203578178848,3.268843534648829,6.5695644263778545
+"people places, household errors","OLS, long minus OLS, short",raw|Man head,-3.1051019020188235,-4.007265513958672,-2.3060542689819585
+"people places, household errors","OLS, long minus OLS, short",raw|Indigenous,-0.20071794689570055,-1.670875774914784,1.1509613849264932
+"people places, household errors","OLS, long minus OLS, short",raw|Not Indigenous,-0.6450341301112346,-1.4128662640955174,0.14353895318701626
+"people places, household errors","OLS, long minus OLS, short","raw|Indigenous, self-identified",1.0297252248882351,-0.3135791576382824,2.0605214772045395
+"people places, household errors","OLS, long minus OLS, short","raw|Not, self-identified",-1.4327092117200664,-2.4285875255457094,-0.32937278545110876
+"people places, household errors","OLS, long minus OLS, short",raw|Rural,-2.0171653097408466,-2.88234779571253,-1.1061232815463424
+"people places, household errors","OLS, long minus OLS, short",raw|Urban,0.01744064798008793,-0.9958279279250289,0.8805312730889403
+"people places, household errors","OLS, long minus OLS, short",raw|Head 65 or over,15.36100846699307,13.377054053000103,17.07515912154891
+"people places, household errors","OLS, long minus OLS, short",raw|Head under 65,-4.840224821998419,-5.578259625733184,-4.145868098013106
+"people places, household errors","OLS, long minus OLS, short",raw|1 to 2 people,31.530980697698013,29.57643284921537,33.662823310431236
+"people places, household errors","OLS, long minus OLS, short",raw|3 to 4 people,-2.7584415673283686,-3.882561715813112,-1.6463597603574374
+"people places, household errors","OLS, long minus OLS, short",raw|5 or more people,-16.859892662577845,-18.019698577570814,-15.747506897065987
+"people places, household errors","OLS, long minus OLS, short",gap|Woman head,7.887137683807303,5.9886917096615315,10.032221112084725
+"people places, household errors","OLS, long minus OLS, short",like|Woman head,7.760433940138874,5.89124046259093,9.935089960005186
+"people places, household errors","OLS, long minus OLS, short",gap|Indigenous,0.444316183215534,-1.3669163219962899,2.1725564615051485
+"people places, household errors","OLS, long minus OLS, short",like|Indigenous,0.9062209997063562,-1.079891309670951,2.984777044298082
+"people places, household errors","OLS, long minus OLS, short","gap|Indigenous, self-identified",2.4624344366083015,0.5384835852529802,4.2317293123198985
+"people places, household errors","OLS, long minus OLS, short","like|Indigenous, self-identified",2.93876570651884,0.9293936801005735,4.769888447263117
+"people places, household errors","OLS, long minus OLS, short",gap|Rural,-2.0346059577209346,-3.364720443546768,-0.5378170909913323
+"people places, household errors","OLS, long minus OLS, short",like|Rural,-2.087452630573871,-3.48277628848051,-0.5364572614676483
+"people places, household errors","OLS, long minus OLS, short",gap|Head 65 or over,20.20123328899149,17.960815201959495,22.09866584910574
+"people places, household errors","OLS, long minus OLS, short",like|Head 65 or over,20.027825487195706,17.841800789415938,21.992324853148425
+"people places, household errors","OLS, long minus OLS, short",gap|5 or more people,-48.390873360275855,-50.74821928426792,-45.907051307863085
+"people places, household errors","OLS, long minus OLS, short",like|5 or more people,-48.04928889603351,-50.399686181903476,-45.5582024031976
+"people places, household errors","OLS, short + size minus OLS, short",exclusion,1.2808508797159206,0.6995391894068428,2.0201083850553267
+"people places, household errors","OLS, short + size minus OLS, short",inclusion,-12.487575467586346,-13.222133541453383,-11.831440168123525
+"people places, household errors","OLS, short + size minus OLS, short",missed_extreme,1.8526317065261786,0.35205556115954195,3.289766072711505
+"people places, household errors","OLS, short + size minus OLS, short",gap_of_missed,-0.19509820770509734,-0.5944478870946539,0.3061758873462405
+"people places, household errors","OLS, short + size minus OLS, short",raw|Woman head,5.937460554328297,4.531763360949466,7.751378535980071
+"people places, household errors","OLS, short + size minus OLS, short",raw|Man head,-0.9197857491214663,-1.8009247605199512,-0.10832787462199872
+"people places, household errors","OLS, short + size minus OLS, short",raw|Indigenous,7.461269513204995,6.005259820613515,8.971590094945045
+"people places, household errors","OLS, short + size minus OLS, short",raw|Not Indigenous,0.1037784405043638,-0.6342304634443379,0.9188304697043342
+"people places, household errors","OLS, short + size minus OLS, short","raw|Indigenous, self-identified",6.499911740025137,5.119830141484061,7.483324526589676
+"people places, household errors","OLS, short + size minus OLS, short","raw|Not, self-identified",-1.5139215540321729,-2.290662419020565,-0.351890318573001
+"people places, household errors","OLS, short + size minus OLS, short",raw|Rural,8.034061650018316,7.059099050380876,9.070667386164796
+"people places, household errors","OLS, short + size minus OLS, short",raw|Urban,-1.4864401059793408,-2.3469090528495857,-0.5166985214818206
+"people places, household errors","OLS, short + size minus OLS, short",raw|Head 65 or over,12.629104340074072,10.599587987449887,14.52926133851388
+"people places, household errors","OLS, short + size minus OLS, short",raw|Head under 65,-1.7574219500432733,-2.413643766830415,-1.0087492657623018
+"people places, household errors","OLS, short + size minus OLS, short",raw|1 to 2 people,36.210492873475985,34.262947965928824,38.06736114603079
+"people places, household errors","OLS, short + size minus OLS, short",raw|3 to 4 people,-1.1929140282322805,-2.0488368312196217,0.12169410365238112
+"people places, household errors","OLS, short + size minus OLS, short",raw|5 or more people,-16.32491577117614,-17.648204590856356,-15.407618896438654
+"people places, household errors","OLS, short + size minus OLS, short",gap|Woman head,6.857246303449763,5.019642969114542,9.15699149747893
+"people places, household errors","OLS, short + size minus OLS, short",like|Woman head,6.786098209239107,5.043872011063593,9.090981067851747
+"people places, household errors","OLS, short + size minus OLS, short",gap|Indigenous,7.357491072700629,5.590229154464584,9.202034504635549
+"people places, household errors","OLS, short + size minus OLS, short",like|Indigenous,8.362617792019627,6.297449435722879,10.463705225664924
+"people places, household errors","OLS, short + size minus OLS, short","gap|Indigenous, self-identified",8.01383329405731,5.906874734527492,9.49105179442741
+"people places, household errors","OLS, short + size minus OLS, short","like|Indigenous, self-identified",8.284997035016609,6.14913938793395,9.75296960214414
+"people places, household errors","OLS, short + size minus OLS, short",gap|Rural,9.520501755997657,8.015905600190605,10.903309100616154
+"people places, household errors","OLS, short + size minus OLS, short",like|Rural,9.706868927872815,8.169554576587487,11.090038869383338
+"people places, household errors","OLS, short + size minus OLS, short",gap|Head 65 or over,14.386526290117345,12.038354719493777,16.28142009395605
+"people places, household errors","OLS, short + size minus OLS, short",like|Head 65 or over,14.34935536810076,11.920520458873527,16.29805229212664
+"people places, household errors","OLS, short + size minus OLS, short",gap|5 or more people,-52.53540864465213,-54.90408570377611,-50.253593605170124
+"people places, household errors","OLS, short + size minus OLS, short",like|5 or more people,-52.53298643144776,-54.89507126370113,-50.226691567618296
+"people places, household errors","OLS, short + size minus AMAI points",exclusion,5.609857308698587,4.91349148566113,6.368915191434891
+"people places, household errors","OLS, short + size minus AMAI points",inclusion,-17.116203481477406,-17.867759891502757,-16.382914419143255
+"people places, household errors","OLS, short + size minus AMAI points",missed_extreme,6.402875329955528,4.852692635011795,7.982882435628563
+"people places, household errors","OLS, short + size minus AMAI points",gap_of_missed,0.4830722239971976,0.015783798689120238,0.9643487417701331
+"people places, household errors","OLS, short + size minus AMAI points",raw|Woman head,14.032421943316912,12.34800145902322,15.852769657993736
+"people places, household errors","OLS, short + size minus AMAI points",raw|Man head,1.6294927218311273,0.6396842708235717,2.567665681049964
+"people places, household errors","OLS, short + size minus AMAI points",raw|Indigenous,3.5612769260183725,2.0845202314368665,5.221321817997255
+"people places, household errors","OLS, short + size minus AMAI points",raw|Not Indigenous,6.0000133241659555,5.142840236205963,6.879740465673009
+"people places, household errors","OLS, short + size minus AMAI points","raw|Indigenous, self-identified",5.415530890463103,4.064437936248767,6.643476771153342
+"people places, household errors","OLS, short + size minus AMAI points","raw|Not, self-identified",5.713917815247534,4.872252129144152,6.942881664630772
+"people places, household errors","OLS, short + size minus AMAI points",raw|Rural,6.4330631012734685,5.3268309196979775,7.559840448992941
+"people places, household errors","OLS, short + size minus AMAI points",raw|Urban,5.272528881281154,4.305108330643831,6.341038988053667
+"people places, household errors","OLS, short + size minus AMAI points",raw|Head 65 or over,20.44470534364125,18.155835083785156,22.577656010793092
+"people places, household errors","OLS, short + size minus AMAI points",raw|Head under 65,1.6381169985601076,0.8705634370180014,2.5038501709895704
+"people places, household errors","OLS, short + size minus AMAI points",raw|1 to 2 people,57.2001971602066,55.23649208805425,58.92686984441571
+"people places, household errors","OLS, short + size minus AMAI points",raw|3 to 4 people,6.190186238513405,5.206758573950223,7.3841168959742465
+"people places, household errors","OLS, short + size minus AMAI points",raw|5 or more people,-25.3252384281629,-26.507349546332634,-24.399004681353663
+"people places, household errors","OLS, short + size minus AMAI points",gap|Woman head,12.402929221485785,10.312690453493115,14.734572404706086
+"people places, household errors","OLS, short + size minus AMAI points",like|Woman head,12.356425253400445,10.398915422377987,14.648547361063187
+"people places, household errors","OLS, short + size minus AMAI points",gap|Indigenous,-2.438736398147583,-4.3005751913754136,-0.4488858357023303
+"people places, household errors","OLS, short + size minus AMAI points",like|Indigenous,-1.8436598528974741,-3.83867984065295,0.2426594205509381
+"people places, household errors","OLS, short + size minus AMAI points","gap|Indigenous, self-identified",-0.2983869247844311,-2.325984640919321,1.36031156852492
+"people places, household errors","OLS, short + size minus AMAI points","like|Indigenous, self-identified",-0.11487825320290312,-2.1434702488607735,1.58855021012703
+"people places, household errors","OLS, short + size minus AMAI points",gap|Rural,1.1605342199923143,-0.4808149793944917,2.7305074880529507
+"people places, household errors","OLS, short + size minus AMAI points",like|Rural,1.3124458565665904,-0.31714088032868276,2.9483841088353424
+"people places, household errors","OLS, short + size minus AMAI points",gap|Head 65 or over,18.806588345081142,16.1119132286588,21.041169628927673
+"people places, household errors","OLS, short + size minus AMAI points",like|Head 65 or over,18.76662193044753,16.074419398875555,20.972151541675057
+"people places, household errors","OLS, short + size minus AMAI points",gap|5 or more people,-82.5254355883695,-84.83861752044511,-80.44692470617383
+"people places, household errors","OLS, short + size minus AMAI points",like|5 or more people,-82.77843565947919,-85.03468878150187,-80.83048228669446
+"people places, household errors","OLS, long minus OLS, short + size",exclusion,-1.8548020376032213,-2.385269302516074,-1.4501544273392775
+"people places, household errors","OLS, long minus OLS, short + size",inclusion,-0.8976628155189061,-1.3772603222239328,-0.433884146235467
+"people places, household errors","OLS, long minus OLS, short + size",missed_extreme,-3.758109586559165,-4.721434159673408,-2.9154546948661424
+"people places, household errors","OLS, long minus OLS, short + size",gap_of_missed,-0.9254370148250359,-1.226322418693709,-0.6733523918217557
+"people places, household errors","OLS, long minus OLS, short + size",raw|Woman head,-1.155424772539817,-2.032707781429491,-0.1646111909366695
+"people places, household errors","OLS, long minus OLS, short + size",raw|Man head,-2.1853161528973573,-2.8485691725327764,-1.6346162018000239
+"people places, household errors","OLS, long minus OLS, short + size",raw|Indigenous,-7.661987460100695,-9.001914038174176,-6.527592715690723
+"people places, household errors","OLS, long minus OLS, short + size",raw|Not Indigenous,-0.7488125706155984,-1.3202861437162232,-0.2509895290370822
+"people places, household errors","OLS, long minus OLS, short + size","raw|Indigenous, self-identified",-5.470186515136902,-6.249432304531363,-4.494253462258265
+"people places, household errors","OLS, long minus OLS, short + size","raw|Not, self-identified",0.0812123423121065,-0.7138474613517024,0.6238352277120821
+"people places, household errors","OLS, long minus OLS, short + size",raw|Rural,-10.051226959759163,-10.778173863329725,-9.204291375431149
+"people places, household errors","OLS, long minus OLS, short + size",raw|Urban,1.5038807539594288,0.7609441009244646,2.0165974277948098
+"people places, household errors","OLS, long minus OLS, short + size",raw|Head 65 or over,2.731904126918998,1.3936126397574782,4.168213597664263
+"people places, household errors","OLS, long minus OLS, short + size",raw|Head under 65,-3.0828028719551455,-3.6744300621504578,-2.574889367048018
+"people places, household errors","OLS, long minus OLS, short + size",raw|1 to 2 people,-4.6795121757779725,-6.1237462109691325,-3.283004911141454
+"people places, household errors","OLS, long minus OLS, short + size",raw|3 to 4 people,-1.565527539096088,-2.7599083153360087,-0.854598777738283
+"people places, household errors","OLS, long minus OLS, short + size",raw|5 or more people,-0.5349768914017048,-1.0715135557256754,0.5008645224892482
+"people places, household errors","OLS, long minus OLS, short + size",gap|Woman head,1.0298913803575402,-0.02871524952140213,2.4352171690258007
+"people places, household errors","OLS, long minus OLS, short + size",like|Woman head,0.9743357308997673,-0.07601692562575994,2.389005240698873
+"people places, household errors","OLS, long minus OLS, short + size",gap|Indigenous,-6.913174889485095,-8.427370880619188,-5.601359404560186
+"people places, household errors","OLS, long minus OLS, short + size",like|Indigenous,-7.456396792313271,-9.204904208050879,-5.916994122160098
+"people places, household errors","OLS, long minus OLS, short + size","gap|Indigenous, self-identified",-5.5513988574490085,-6.529383007880589,-4.196035610999714
+"people places, household errors","OLS, long minus OLS, short + size","like|Indigenous, self-identified",-5.346231328497769,-6.340711079333446,-3.9887226084449483
+"people places, household errors","OLS, long minus OLS, short + size",gap|Rural,-11.555107713718591,-12.4588672882671,-10.35147375800216
+"people places, household errors","OLS, long minus OLS, short + size",like|Rural,-11.794321558446686,-12.743900732280359,-10.54277819790364
+"people places, household errors","OLS, long minus OLS, short + size",gap|Head 65 or over,5.8147069988741436,4.332772993995808,7.660899855113755
+"people places, household errors","OLS, long minus OLS, short + size",like|Head 65 or over,5.678470119094946,4.127847263268565,7.471846914559257
+"people places, household errors","OLS, long minus OLS, short + size",gap|5 or more people,4.144535284376275,2.8005119965936123,5.988616977674685
+"people places, household errors","OLS, long minus OLS, short + size",like|5 or more people,4.483697535414251,3.1019081834428692,6.356801816696121
+"people places, household errors","OLS, long minus AMAI points",exclusion,3.7550552710953653,3.0079027740749287,4.460156705835941
+"people places, household errors","OLS, long minus AMAI points",inclusion,-18.013866296996312,-18.825250318126827,-17.270298072482582
+"people places, household errors","OLS, long minus AMAI points",missed_extreme,2.6447657433963627,0.9358127342783621,4.215794490038586
+"people places, household errors","OLS, long minus AMAI points",gap_of_missed,-0.4423647908278383,-0.9227662083380145,0.09825515010546183
+"people places, household errors","OLS, long minus AMAI points",raw|Woman head,12.876997170777095,11.167480232424445,14.80767677859583
+"people places, household errors","OLS, long minus AMAI points",raw|Man head,-0.55582343106623,-1.6081443618231883,0.4097218377790214
+"people places, household errors","OLS, long minus AMAI points",raw|Indigenous,-4.100710534082323,-5.673165588233512,-2.6290810429504456
+"people places, household errors","OLS, long minus AMAI points",raw|Not Indigenous,5.251200753550357,4.446456633706062,6.179753242149443
+"people places, household errors","OLS, long minus AMAI points","raw|Indigenous, self-identified",-0.05465562467379925,-1.333826747197761,1.2892579576056047
+"people places, household errors","OLS, long minus AMAI points","raw|Not, self-identified",5.79513015755964,4.745351757107561,7.000538603499299
+"people places, household errors","OLS, long minus AMAI points",raw|Rural,-3.618163858485694,-4.701833713137791,-2.473901268918036
+"people places, household errors","OLS, long minus AMAI points",raw|Urban,6.776409635240583,5.764217699024984,7.691115759904309
+"people places, household errors","OLS, long minus AMAI points",raw|Head 65 or over,23.176609470560248,20.76545783778904,25.383571718345785
+"people places, household errors","OLS, long minus AMAI points",raw|Head under 65,-1.4446858733950378,-2.27157209249744,-0.5943900222339558
+"people places, household errors","OLS, long minus AMAI points",raw|1 to 2 people,52.52068498442863,50.38885830071973,54.44337054595005
+"people places, household errors","OLS, long minus AMAI points",raw|3 to 4 people,4.624658699417317,3.5442182895318086,5.602867499779796
+"people places, household errors","OLS, long minus AMAI points",raw|5 or more people,-25.860215319564606,-26.96201153660206,-24.725295222580275
+"people places, household errors","OLS, long minus AMAI points",gap|Woman head,13.432820601843325,11.367551031514651,15.919543504857982
+"people places, household errors","OLS, long minus AMAI points",like|Woman head,13.330760984300213,11.366298323880981,15.797180979329653
+"people places, household errors","OLS, long minus AMAI points",gap|Indigenous,-9.351911287632678,-11.435908249597915,-7.4688754251890375
+"people places, household errors","OLS, long minus AMAI points",like|Indigenous,-9.300056645210745,-11.606616893272697,-7.224280239689629
+"people places, household errors","OLS, long minus AMAI points","gap|Indigenous, self-identified",-5.84978578223344,-7.841387012181743,-3.9134280547332105
+"people places, household errors","OLS, long minus AMAI points","like|Indigenous, self-identified",-5.461109581700672,-7.41657591919712,-3.476674877228645
+"people places, household errors","OLS, long minus AMAI points",gap|Rural,-10.394573493726277,-11.960476766529297,-8.51099935822914
+"people places, household errors","OLS, long minus AMAI points",like|Rural,-10.481875701880096,-12.115704462869449,-8.593073380422
+"people places, household errors","OLS, long minus AMAI points",gap|Head 65 or over,24.621295343955286,21.887634011123406,27.044293252224367
+"people places, household errors","OLS, long minus AMAI points",like|Head 65 or over,24.445092049542477,21.76238912764735,26.855385339549535
+"people places, household errors","OLS, long minus AMAI points",gap|5 or more people,-78.38090030399323,-80.67279846344611,-75.83350300670115
+"people places, household errors","OLS, long minus AMAI points",like|5 or more people,-78.29473812406493,-80.574336190278,-75.81083437266973
+"people places, household errors","Boosting, long minus Boosting, short",exclusion,-1.209378344326396,-1.9239622843766995,-0.515223125381733
+"people places, household errors","Boosting, long minus Boosting, short",inclusion,-13.65858329728838,-14.378367449779557,-12.9244037162144
+"people places, household errors","Boosting, long minus Boosting, short",missed_extreme,-2.3565989311776683,-3.8621770991186994,-0.9293014859653572
+"people places, household errors","Boosting, long minus Boosting, short",gap_of_missed,-1.2088439206405148,-1.665262077492325,-0.6978142513487906
+"people places, household errors","Boosting, long minus Boosting, short",raw|Woman head,5.488797862680769,3.7161268461644132,7.268459663826608
+"people places, household errors","Boosting, long minus Boosting, short",raw|Man head,-4.374825512447501,-5.261269162500507,-3.4890972041655735
+"people places, household errors","Boosting, long minus Boosting, short",raw|Indigenous,-1.5491290869640242,-2.9593731152942477,-0.2330165774093339
+"people places, household errors","Boosting, long minus Boosting, short",raw|Not Indigenous,-1.144672171641993,-2.0103819019063374,-0.300812008366836
+"people places, household errors","Boosting, long minus Boosting, short","raw|Indigenous, self-identified",-0.646336295365078,-1.8561244259975467,0.47553591172609305
+"people places, household errors","Boosting, long minus Boosting, short","raw|Not, self-identified",-1.5108836226888513,-2.6654959184060814,-0.3698343742792953
+"people places, household errors","Boosting, long minus Boosting, short",raw|Rural,-1.7133822711221622,-2.6930762370897203,-0.7958856301976877
+"people places, household errors","Boosting, long minus Boosting, short",raw|Urban,-1.002850579857629,-1.9687809691118272,-0.04185648086573036
+"people places, household errors","Boosting, long minus Boosting, short",raw|Head 65 or over,16.991861191142895,14.911636028829838,18.725298147988074
+"people places, household errors","Boosting, long minus Boosting, short",raw|Head under 65,-6.082404113598386,-6.838552756953094,-5.246038423721525
+"people places, household errors","Boosting, long minus Boosting, short",raw|1 to 2 people,29.167423969544856,26.712899118153683,31.127240240800255
+"people places, household errors","Boosting, long minus Boosting, short",raw|3 to 4 people,-3.110434404452029,-4.362599806248153,-1.800165373870043
+"people places, household errors","Boosting, long minus Boosting, short",raw|5 or more people,-16.811866436705582,-18.059239165200715,-15.559021216572027
+"people places, household errors","Boosting, long minus Boosting, short",gap|Woman head,9.86362337512827,7.501875800394914,12.150525612104703
+"people places, household errors","Boosting, long minus Boosting, short",like|Woman head,9.714989792275233,7.416309388993306,11.998870609132668
+"people places, household errors","Boosting, long minus Boosting, short",gap|Indigenous,-0.40445691532202943,-2.1130078505301837,1.3542233601735052
+"people places, household errors","Boosting, long minus Boosting, short",like|Indigenous,-0.35116026351352403,-2.2943754703241086,1.7495513055580434
+"people places, household errors","Boosting, long minus Boosting, short","gap|Indigenous, self-identified",0.8645473273237734,-0.9827925020048299,2.7302104315248976
+"people places, household errors","Boosting, long minus Boosting, short","like|Indigenous, self-identified",1.2273543172906933,-0.7074470041537669,3.210987392898528
+"people places, household errors","Boosting, long minus Boosting, short",gap|Rural,-0.710531691264535,-2.231810000953929,0.9858739857456452
+"people places, household errors","Boosting, long minus Boosting, short",like|Rural,-0.7116859171999579,-2.2813896695087523,1.003144214978111
+"people places, household errors","Boosting, long minus Boosting, short",gap|Head 65 or over,23.07426530474128,20.61558475812093,25.04727306112384
+"people places, household errors","Boosting, long minus Boosting, short",like|Head 65 or over,22.85389270892849,20.38709668953796,24.710406406437542
+"people places, household errors","Boosting, long minus Boosting, short",gap|5 or more people,-45.979290406250435,-48.4095675958738,-43.16523553179419
+"people places, household errors","Boosting, long minus Boosting, short",like|5 or more people,-45.60685719801552,-47.90524760357804,-42.858101554073386
+"people places, household errors","Boosting, long minus OLS, long",exclusion,-1.2546316762112681,-1.6196677990808726,-0.9207590108735851
+"people places, household errors","Boosting, long minus OLS, long",inclusion,-0.340242678756816,-0.6419677089474536,0.0048361768103030505
+"people places, household errors","Boosting, long minus OLS, long",missed_extreme,-1.549688856678955,-2.166146526230519,-0.8411726568526465
+"people places, household errors","Boosting, long minus OLS, long",gap_of_missed,-0.3130942352413797,-0.5173908623086201,-0.11209781534696138
+"people places, household errors","Boosting, long minus OLS, long",raw|Woman head,-0.5949444266697057,-1.37008697367374,0.11348363967540676
+"people places, household errors","Boosting, long minus OLS, long",raw|Man head,-1.566388947350596,-2.0452964667024136,-1.1369941268831711
+"people places, household errors","Boosting, long minus OLS, long",raw|Indigenous,-0.7490803688542407,-1.5517851620467549,0.09790869354603744
+"people places, household errors","Boosting, long minus OLS, long",raw|Not Indigenous,-1.3509148806001932,-1.7732638086219583,-0.9328324850982143
+"people places, household errors","Boosting, long minus OLS, long","raw|Indigenous, self-identified",-1.1872679645745912,-1.8614663511115805,-0.5494701773277103
+"people places, household errors","Boosting, long minus OLS, long","raw|Not, self-identified",-1.2907044964669083,-1.823108331771819,-0.8251645603907306
+"people places, household errors","Boosting, long minus OLS, long",raw|Rural,-0.34912737847570874,-0.9615498879749004,-0.02054631717006925
+"people places, household errors","Boosting, long minus OLS, long",raw|Urban,-1.6256839009769024,-2.113496990775936,-1.0986296743723043
+"people places, household errors","Boosting, long minus OLS, long",raw|Head 65 or over,-1.3475636859148352,-2.510006035150065,-0.4220451374569729
+"people places, household errors","Boosting, long minus OLS, long",raw|Head under 65,-1.2297509488743614,-1.6158662562382404,-0.8359064296519065
+"people places, household errors","Boosting, long minus OLS, long",raw|1 to 2 people,-4.512051855694978,-5.450972368770673,-3.595593515231656
+"people places, household errors","Boosting, long minus OLS, long",raw|3 to 4 people,-0.804075519075603,-1.393719834651116,-0.1537601020836598
+"people places, household errors","Boosting, long minus OLS, long",raw|5 or more people,0.13113040731025194,-0.5151415050883826,0.7308540992938236
+"people places, household errors","Boosting, long minus OLS, long",gap|Woman head,0.9714445206808904,0.015776616550636655,1.9000843236478606
+"people places, household errors","Boosting, long minus OLS, long",like|Woman head,0.9397920432946236,-0.0052389143126217175,1.8792346822222281
+"people places, household errors","Boosting, long minus OLS, long",gap|Indigenous,0.6018345117459489,-0.36169320492421375,1.6472932220079832
+"people places, household errors","Boosting, long minus OLS, long",like|Indigenous,0.5608185773344374,-0.623202092627841,1.6855122268636102
+"people places, household errors","Boosting, long minus OLS, long","gap|Indigenous, self-identified",0.10343653189231716,-0.7914029151246307,0.9523614253547449
+"people places, household errors","Boosting, long minus OLS, long","like|Indigenous, self-identified",0.09816676502655497,-0.8139080274838113,1.024764849500401
+"people places, household errors","Boosting, long minus OLS, long",gap|Rural,1.2765565225011954,0.3914687634683322,1.877831178022961
+"people places, household errors","Boosting, long minus OLS, long",like|Rural,1.3380860398975258,0.4078504047564545,1.9657756939932396
+"people places, household errors","Boosting, long minus OLS, long",gap|Head 65 or over,-0.11781273704047379,-1.4531025383234257,0.9423976177665838
+"people places, household errors","Boosting, long minus OLS, long",like|Head 65 or over,-0.15200039443159596,-1.4543551936786363,0.9078495812015014
+"people places, household errors","Boosting, long minus OLS, long",gap|5 or more people,4.6431822630052295,3.532703619462478,5.804895547163877
+"people places, household errors","Boosting, long minus OLS, long",like|5 or more people,4.692686420911045,3.5935701958193373,5.825065832328709

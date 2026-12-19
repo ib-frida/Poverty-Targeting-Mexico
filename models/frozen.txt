@@ -1,0 +1,15 @@
+8a36415662d1cf34bd0a99e6b4d9e2934e3c562b8bb611b33ff788db2c012a3d *code/audit.py
+d512d8d8095fcfe8a910a8f21bf38c51dd1617ee1e007da3388663ff4c6f63a6 *code/03_errors.py
+edaf272d203d9c64564c1e7e5d635d576b20146e8c1cdcfca82c2e560e687216 *models/boosting_long.joblib
+909293fde529783c6d2117a96a3f2f69034e538043596b3e956fefd815924ab5 *models/boosting_short.joblib
+ac5ff3fb8aaee51886dde2aba798cd80b58fdbad855aebfa920fb88f5680fa27 *models/ols_long.joblib
+c146cca24ced944a4eca8d973765819b72a6730bae51ed9a377acfff01aab13f *models/ols_short.joblib
+39f98e6693acff97844f36704239679705582939d6cd6eafa6feb8c3f1e42664 *models/ols_short_size.joblib
+92e3cc8de642e6ec0da1d1c628025f4bdad749176ab65f15184014e1db8109c6 *models/settings.json
+Sat Dec 19 00:35:28     2026
+After freezing, before any 2024 error was computed: audit.py accepts one blank bathroom answer in 2024.
+596b3ee40f2d3836af1201626fdb454531df1953de9aaaf84d34b575491811d9 *code/audit.py
+Sat Dec 19 00:37:13     2026
+After the test: credit to AMAI added in a comment of audit.py. No change to the calculations.
+8edfa4642dafae8fb4ffbc4c527402d49bd0e39b5ba86643f0dd92383cb012ed *code/audit.py
+Sat Dec 19 09:18:34     2026
