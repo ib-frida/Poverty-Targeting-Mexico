@@ -26,6 +26,7 @@ This is a simulation with survey data. It does not evaluate any real programme. 
 | `Report.md` | Findings, suggestions and limits |
 | `main.ipynb` | Results and charts, from the summary tables |
 | `code/` | Scripts, numbered in order. `audit.py` holds the shared parts |
+| `sql/` | Income poverty by state and sex of the household head, in SQL, checked against the official results for all 32 states |
 | `data/processed/` | Summary tables. Household files are left out |
 | `models/` | Trained rules and `frozen.txt`, their fingerprints from before the test |
 | `figures/` | Charts |
@@ -35,7 +36,7 @@ This is a simulation with survey data. It does not evaluate any real programme. 
 The notebook needs no download:
 
 ```
-pip install pandas numpy matplotlib scikit-learn==1.6.1 jupyter
+pip install -r requirements.txt
 jupyter notebook main.ipynb
 ```
 
@@ -50,6 +51,7 @@ python code/04_which_questions_2022.py
 python code/01_reproduce.py 2024
 python code/03_errors.py 2024
 python code/05_income_steps_2024.py
+python sql/run.py
 ```
 
 ## Data credit
