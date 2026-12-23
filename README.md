@@ -27,6 +27,7 @@ This is a simulation with survey data. It does not evaluate any real programme. 
 | `main.ipynb` | Results and charts, from the summary tables |
 | `code/` | Scripts, numbered in order. `audit.py` holds the shared parts |
 | `sql/` | Income poverty by state and sex of the household head, in SQL, checked against the official results for all 32 states |
+| `r/` | The share of poor people left out, re-estimated with R's `survey` package. It gives the same estimates as the Python code and checks their margins of error |
 | `data/processed/` | Summary tables. Household files are left out |
 | `models/` | Trained rules and `frozen.txt`, their fingerprints from before the test |
 | `figures/` | Charts |
@@ -52,7 +53,10 @@ python code/01_reproduce.py 2024
 python code/03_errors.py 2024
 python code/05_income_steps_2024.py
 python sql/run.py
+Rscript r/exclusion_survey.R
 ```
+
+The last step needs R and its `survey` package: `install.packages("survey")`.
 
 ## Data credit
 
