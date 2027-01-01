@@ -139,6 +139,10 @@ python code/04_which_questions_2022.py
 
 Tables go to `data/processed/`. Charts go to `figures/` when you run the notebook.
 
+## How AI was used
+
+I proposed testing AMAI's score. The analysis, code and text were built with AI assistance.
+
 ## Credits and licence
 
 By Frida Ibarra, [frida@fridaibarra.me](mailto:frida@fridaibarra.me), December 2026.
